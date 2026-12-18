@@ -7,8 +7,53 @@
     <prefix>Regulation</prefix>
     <num>.01</num>
     <heading>Definitions.</heading>
-    <text>The definitions contained in <cite doc="Md. Code" path="gbr|8-101">Business Regulation Article, §8-101, Annotated Code of Maryland</cite>, are incorporated into these regulations, by reference, as Regulation .01.</text>
-    <annotations/>
+    <para>
+      <num>A.</num>
+      <text>The definitions contained in <cite doc="Md. Code" path="gbr|8-101">Business Regulation Article, §8-101, Annotated Code of Maryland</cite>, are incorporated into these regulations, by reference.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>“Home improvement,” as defined in <cite doc="Md. Code" path="gbr|8-101">Business Regulation Article, §8-101, Annotated Code of Maryland</cite>, includes the installation and maintenance of residential rooftop solar energy generating systems.</text>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>“Minimum standards for product design” means the standards imposed by applicable local electrical, building, and fire codes, applicable federal and State law, and standards imposed by the pertinent electric utility if a residential rooftop solar energy generating system is to be connected to the electric grid.</text>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>“Owner” includes a homeowner, tenant, or other person who buys, contracts for, orders, or is entitled to a home improvement.</text>
+    </para>
+    <para>
+      <num>E.</num>
+      <text>“Residential rooftop solar energy generating system” means a solar energy generating system installed on a rooftop of a house, townhouses, or an apartment building that contains no more than three single-family units.</text>
+    </para>
+    <para>
+      <num>F.</num>
+      <text>Solar Contractor.</text>
+      <para>
+        <num>(1)</num>
+        <text>“Solar contractor” means a person, other than employee of an owner, who offers or agrees to install or perform maintenance on a residential rooftop solar energy generating system for an owner.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>“Solar contractor” does not include an electrician licensed by the Maryland Board of Electricians who installs or performs maintenance on a residential rooftop solar energy generating system pursuant to a contract with:</text>
+        <para>
+          <num>(a)</num>
+          <text>A solar contractor to perform all or part of a home improvement contract; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Another subcontractor who has a contract with a solar contractor to perform all or part of a subcontract to a home improvement contract.</text>
+        </para>
+      </para>
+    </para>
+    <para>
+      <num>G.</num>
+      <text>“Solar contractor license” means a license issued by the Commission to act as a solar contractor.</text>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|25-312-F" target-path="09|08|01|.01" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -20,9 +65,11 @@
   <section>
     <prefix>Regulation</prefix>
     <num>.03</num>
-    <heading>Licenses for Contractors and Salesmen.</heading>
-    <text>All contractors and salesmen required to be licensed shall have licenses on and after October 1, 1962.</text>
-    <annotations/>
+    <heading>Solar Contractors.</heading>
+    <text>All contractors that act as a solar contractor must hold a solar contractor license on and after July 1, 2026.</text>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|25-312-F" target-path="09|08|01|.03" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -30,11 +77,27 @@
     <heading>Corporate or Partnership Licensure.</heading>
     <para>
       <num>A.</num>
-      <text>A corporation or partnership may not act as a home improvement contractor unless it obtains a corporate or partnership home improvement contractor's license.</text>
+      <text>License Required<em>.</em></text>
+      <para>
+        <num>(1)</num>
+        <text>A corporation or partnership may not act as a home improvement contractor unless it obtains a corporate or partnership contractor license.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>A corporation or partnership may not act as a solar contractor unless it obtains a corporate or partnership solar contractor license.</text>
+      </para>
     </para>
     <para>
       <num>B.</num>
-      <text>To obtain and maintain a corporate or partnership home improvement license, the corporation or partnership shall employ one individual licensed contractor who shall be in responsible charge of the corporation's or partnership's home improvement work.</text>
+      <text>Individual Licensee Required.</text>
+      <para>
+        <num>(1)</num>
+        <text>To obtain and maintain a corporate or partnership contractor license, the corporation or partnership shall employ one individual licensed contractor who shall be in responsible charge of the corporation's or partnership's home improvement work.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>To obtain and maintain a corporate or partnership solar contractor license, the corporation or partnership’s individual licensed contractor in responsible charge of the corporation's or partnership's home improvement work must hold an individual solar contractor license.</text>
+      </para>
     </para>
     <para>
       <num>C.</num>
@@ -60,7 +123,9 @@
       <num>E.</num>
       <text>The Commissions may, pursuant to <cite doc="Md. Code" path="gbr|8-311">Business Regulation Article, §8-311, Annotated Code of Maryland</cite>, sanction a corporation or partnership for conduct which is in violation of <cite doc="Md. Code" path="gbr">Business Regulation Article, Title 8, Annotated Code of Maryland</cite>.</text>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|25-312-F" target-path="09|08|01|.04" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -613,6 +678,58 @@
     </para>
     <annotations/>
   </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.28</num>
+    <heading>Residential Rooftop Solar Energy Generating System Installation and Maintenance.</heading>
+    <para>
+      <num>A.</num>
+      <text>A person must have a solar contractor license whenever the person acts as a solar contractor.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Only individuals who hold an electrician license issued by the Maryland Board of Electricians may install or perform maintenance on the electrical components of a residential rooftop solar energy generating system.</text>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>Solar Contractor Licensing.</text>
+      <para>
+        <num>(1)</num>
+        <text>An applicant for a solar contractor license must have an active contractor license.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>An applicant for a solar contractor license shall:</text>
+        <para>
+          <num>(a)</num>
+          <text>Submit to the Commission a complete application on the form that the Commission provides;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Certify, under oath, that the applicant:</text>
+          <para>
+            <num>(i)</num>
+            <text>Understands and will comply with <cite doc="Md. Code" path="gpu|7-320">Public Utilities Article, §7-320(b), Annotated Code of Maryland</cite>; and</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>Will employ licensed electricians to install or perform maintenance on the electrical components of residential rooftop solar energy generating systems.</text>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Unless otherwise provided in this subtitle, the provisions of Business Regulation Article, §§<cite doc="Md. Code" path="gbr|8-305">8-305</cite>—<cite doc="Md. Code" path="gbr|8-317">8-317</cite>, Annotated Code of Maryland, and <cite path="|09.08.01">COMAR 09.08.01</cite> apply to solar contractor license applicants and licensees.</text>
+      </para>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>Nothing in this regulation is to be construed to require a licensed electrician who is acting within the scope of their license and who does not offer or agree to install or perform maintenance on a residential rooftop solar energy generating system for an owner to hold a solar contractor license.</text>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|25-312-F" target-path="09|08|01|.28" type="History" display="false"/>
+    </annotations>
+  </section>
   <annotations>
     <annotation managed="false" type="Authority" dest="container">Business Regulation Article, §§<cite doc="Md. Code" path="gbr|8-207">8-207</cite>(a), <cite doc="Md. Code" path="gbr|8-212">8-212</cite>(a)(<cite doc="Md. Code" path="gbr|1">1</cite>) and (2), 8-309, 8-311(a)(11)—(13), 8-501(c)(1)(ix), and 8-616, Annotated Code of Maryland</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container">Effective date:</annotation>
@@ -633,8 +750,11 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1986-05-19"><cite path="|09|08|01|.40">Regulation .40</cite> adopted effective May 19, 1986 (13:10 Md. R. 1154)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1987-04-20"><cite path="|09|08|01|.41">Regulation .41</cite> adopted effective April 20, 1987 (14:8 Md. R. 938)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1987-12-14" discontinuity="true">Chapter revised effective December 14, 1987 (14:25 Md. R. 2658)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-06-23"><cite path="|09|08|01|.04|B.">Regulation .04B</cite>, D amended effective June 23, 2025 (52:12 Md. R. 599)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|09|08|01|.01">Regulation .01</cite> amended effective December 10, 2026 (53:24 Md. R. 1204)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|09|08|01|.03">Regulation .03</cite> amended effective December 10, 2026 (53:24 Md. R. 1204)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|09|08|01|.04|A.">Regulation .04A</cite>, B amended effective December 10, 2026 (53:24 Md. R. 1204)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2000-07-10"><cite path="|09|08|01|.04|B.">Regulation .04B</cite> amended effective July 10, 2000 (27:13 Md. R. 1211)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-06-23"><cite path="|09|08|01|.04|B.">Regulation .04B</cite>, D amended effective June 23, 2025 (52:12 Md. R. 599)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1988-02-22"><cite path="|09|08|01|.06">Regulation .06</cite> adopted effective February 22, 1988 (15:4 Md. R. 471)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2001-02-19"><cite path="|09|08|01|.09|B.">Regulation .09B</cite> amended effective February 19, 2001 (28:3 Md. R. 205)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1995-06-01"><cite path="|09|08|01|.11">Regulation .11</cite> amended effective June 1, 1995 (22:10 Md. R. 705)</annotation>
@@ -650,5 +770,6 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1994-10-31"><cite path="|09|08|01|.25">Regulation .25</cite> adopted effective October 31, 1994 (21:20 Md. R. 1732)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2012-08-20"><cite path="|09|08|01|.26">Regulation .26</cite> adopted effective August 20, 2012 (39:16 Md. R. 1080)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2019-04-08"><cite path="|09|08|01|.27">Regulation .27</cite> adopted effective April 8, 2019 (46:7 Md. R. 370)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|09|08|01|.28">Regulation .28</cite> adopted effective December 10, 2026 (53:24 Md. R. 1204)</annotation>
   </annotations>
 </container>

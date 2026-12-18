@@ -247,7 +247,39 @@
     </para>
     <para>
       <num>C.</num>
-      <text>Limitations on Restricted Use Pesticide. A person may not use a restricted use pesticide unless that person is a certified applicator or is a person working under the supervision of a certified applicator.</text>
+      <text>Limitations on Restricted Use Pesticide.</text>
+      <para>
+        <num>(1)</num>
+        <text>Except as provided in <cite path="15|05|01|.02|C.|(2)">§C(2) of this regulation</cite>, a person may not use a restricted use pesticide unless that person is a certified applicator.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>A person who is not certified to apply a restricted use pesticide may apply a restricted use pesticide if:</text>
+        <para>
+          <num>(a)</num>
+          <text>The pesticide being applied is not a fumigant, a predator control pesticide, sodium cyanide, or sodium fluoroacetate;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>The person is working under the direct supervision of a private applicator certified under this chapter;</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>The person is at least:</text>
+          <para>
+            <num>(i)</num>
+            <text>18 years old; or</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>16 years old and is also an immediate family member, as that term is defined under 40 C.F.R. §170.305, of the private applicator; and</text>
+          </para>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>The requirements of 40 CFR §171.201(b)(3) have not been met.</text>
+        </para>
+      </para>
     </para>
     <para>
       <num>D.</num>
@@ -333,7 +365,9 @@
         <text>Establishment of Committee. The Secretary shall establish a committee, with members appointed by the Secretary, to determine alternatives to using Chlorpyrifos or seeds that have been treated with Chlorpyrifos, which shall dissolve on December 31, 2021.</text>
       </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|25-191-F" target-path="15|05|01|.02" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -441,7 +475,7 @@
     </para>
     <annotations/>
   </section>
-  <section>
+  <section cache:ref-path="15|05|01|.04">
     <prefix>Regulation</prefix>
     <num>.04</num>
     <heading>Pest Control Employees — Responsibilities of Employer, the Department, and Employees.</heading>
@@ -450,7 +484,15 @@
       <text>Responsibility of Licensee or Permittee.</text>
       <para>
         <num>(1)</num>
-        <text>Registering Employees. A licensee or permittee shall register with the Department each employee who performs pest control either when applying, respectively, for a license or permit, or within 30 days after the employee’s employment.</text>
+        <text>Registering Employees.</text>
+        <para>
+          <num>(a)</num>
+          <text>Except as provided in <cite path="15|05|01|.04|A.|(1)|(b)">§A(1)(b) of this regulation</cite>, a licensee or permittee shall register with the Department each employee who performs pest control either when applying, respectively, for a license or permit, or within 30 days after the employee’s employment.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>A licensee or permittee may not register an employee with the Department unless the person is at least 18 years old.</text>
+        </para>
       </para>
       <para>
         <num>(2)</num>
@@ -569,7 +611,9 @@
         <text>Need to Complete Training Program. An employee who has not successfully completed a Department-approved training program may not apply pesticides unless a certified applicator or registered employee is physically present at the time and place of application.</text>
       </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|25-191-F" target-path="15|05|01|.04" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -785,14 +829,26 @@
     </para>
     <para>
       <num>B.</num>
-      <text>Each applicant shall apply to the Department, using a Departmental form.</text>
+      <text>To obtain a private applicator certificate, an applicant shall apply to the Department, using a Departmental form for one or more of the following categories.</text>
+      <para>
+        <num>(1)</num>
+        <text>General Category. This category authorizes a private applicator to conduct general agricultural pest control using restricted use pesticides in areas not specified in §B(2) and (3) of this regulation.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Non-Soil Fumigation. This certification authorizes a private applicator to conduct pest control involving the use of a fumigant to non-soil areas such as stored grain bins.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Soil Fumigation. This certification authorizes a private applicator to conduct pest control involving the use of a fumigant to soil.</text>
+      </para>
     </para>
     <para>
       <num>C.</num>
-      <text>Each applicant for a private applicator certificate shall be 16 years old or older, demonstrate proof of practical knowledge of pest control, and meet the following requirements:</text>
+      <text>Each applicant for a private applicator certificate shall be 18 years old or older, demonstrate proof of practical knowledge of pest control, and meet the following requirements:</text>
       <para>
         <num>(1)</num>
-        <text>Pay a certificate fee of $7;</text>
+        <text>Pay a certificate fee of $7 per category;</text>
       </para>
       <para>
         <num>(2)</num>
@@ -805,14 +861,14 @@
     </para>
     <para>
       <num>E.</num>
-      <text>Certificate Renewal. A certificate may be renewed every 3 years by:</text>
+      <text>Certification Renewal. A certificate may be renewed every 3 years by:</text>
       <para>
         <num>(1)</num>
         <text>Applying to the Department;</text>
       </para>
       <para>
         <num>(2)</num>
-        <text>Paying a certificate fee of $7; and</text>
+        <text>Paying a certificate fee of $7 per category; and</text>
       </para>
       <para>
         <num>(3)</num>
@@ -824,7 +880,7 @@
       <text>Record-Keeping Requirements. A person certified as a private applicator shall maintain records, as indicated in this section, on each general use or restricted use pesticide application. The records shall be held for 2 years, and shall be available, on request, to the Department. The following information shall be recorded:</text>
       <para>
         <num>(1)</num>
-        <text>Name and address of certified applicator;</text>
+        <text>Name, address and certification number of certified applicator;</text>
       </para>
       <para>
         <num>(2)</num>
@@ -859,9 +915,51 @@
         <text>Crop, stored product, site, or commodity treated.</text>
       </para>
     </para>
-    <annotations/>
+    <para>
+      <num>G.</num>
+      <text>Training Record-Keeping Requirements. A certified private applicator shall maintain records of training for all non-certified applicators working under the certified private applicator’s direct supervision. These training records shall include all requirements in 40 CFR 171.201(c)(3)and (e). The records shall be held for 2 years and shall be immediately available, on request, to the Department.</text>
+    </para>
+    <para>
+      <num>H.</num>
+      <text>Competency Standards for Private Applicators. To become a certified private applicator, the applicant shall demonstrate the competencies found in 40 CFR 171.105 for each Departmental Category and corresponding Federal Category.</text>
+    </para>
+    <para>
+      <num>I.</num>
+      <text>Standards for Recertification.</text>
+      <para>
+        <num>(1)</num>
+        <text>Continuing Education Course Evaluation. Courses are evaluated by a Departmental review of the program agenda to ensure that the program will provide applicators with the education to continue to show competency in Private Applicator General and any pertinent application categories as provided in the category standards.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Credits. Continuing Education Credits will be awarded at a rate of 1 credit/unit per 30 minutes of Departmental approved continuing education unit.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Ensuring Standards. The Department may send representatives to observe continuing education courses to ensure compliance with the approved program agenda. A failure to comply with the approved Departmental agenda shall result in penalties such as rescinding course approval.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Continuing Education Providers. Continuing education course providers must verify attendance of certified applicators for the entirety of the course.</text>
+      </para>
+    </para>
+    <para>
+      <num>J.</num>
+      <text>Quantity of Education Required. The following are the quantities of approved Continuing Education Units/Credits required for recertification. Applicators must obtain credits in categories that they are currently certified in the following amounts.</text>
+      <para>
+        <num>(1)</num>
+        <text>Private Applicators must obtain 4 credits in aggregate within the categories they possess once every 3 years.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Credits from Commercial Core approved classes may be applied to recertification in any category.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|25-191-F" target-path="15|05|01|.07" type="History" display="false"/>
+    </annotations>
   </section>
-  <section>
+  <section cache:ref-path="15|05|01|.08">
     <prefix>Regulation</prefix>
     <num>.08</num>
     <heading>Pest Control Applicator, Pest Control Consultant, and Public Agency Applicator Certification, and Categories of Pest Control.</heading>
@@ -894,10 +992,6 @@
             <num>(ii)</num>
             <text>A veterinary practitioner is not required to be certified under this chapter unless that person is a pest control applicator or pest control consultant.</text>
           </para>
-        </para>
-        <para>
-          <num>(c)</num>
-          <text>Grain Treatment. This subcategory authorizes a pest control applicator, public agency applicator, or pest control consultant to perform pest control on, in, or around stored grain to prevent insect and rodent damage, including the use of a fumigant for this purpose.</text>
         </para>
       </para>
       <para>
@@ -967,14 +1061,18 @@
           <num>(d)</num>
           <text>Rodent control — pest control involving rodents found in or around structures.</text>
         </para>
-        <para>
-          <num>(e)</num>
-          <text>Fumigation — pest control involving the use of a fumigant to treat structures or commodities.</text>
-        </para>
       </para>
       <para>
         <num>(8)</num>
-        <text>Public Health. This category authorizes a pest control applicator, public agency applicator, or pest control consultant to perform pest control in public health programs for the management and control of pests having medical and public health importance including, but not limited to, the management and control of mosquitoes.</text>
+        <text>Public Health Pest Control. This category consists of the following two categories.</text>
+        <para>
+          <num>(a)</num>
+          <text>Public Health — Public Agency. This category applies to State, tribal, federal or other governmental employees and contractors who use or supervise the use of restricted use pesticides in government-sponsored public health programs for the management and control of pests having medical and public health importance including, but not limited to, the management and control of mosquitoes.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Public Health — Commercial. This category authorizes a pest control applicator, public agency applicator, or pest control consultant to perform pest control in public health programs for the management and control of pests having medical and public health importance including, but not limited to, the management and control of mosquitoes.</text>
+        </para>
       </para>
       <para>
         <num>(9)</num>
@@ -986,19 +1084,7 @@
       </para>
       <para>
         <num>(11)</num>
-        <text>Miscellaneous. This category authorizes a pest control applicator, pest control consultant, or public agency applicator to perform pest control in a category not included above. Subcategories are:</text>
-        <para>
-          <num>(a)</num>
-          <text>Wood treatment — pest control for the preservation of wood or wood products, including utility pole maintenance, and includes, but is not limited to, pressure treatments, dipping, soaking, diffusion, injection, and topical applications;</text>
-        </para>
-        <para>
-          <num>(b)</num>
-          <text>Tributyltin (TBT) antifoulant paint — pest control involving the use of marine antifoulant paints containing tributyltin;</text>
-        </para>
-        <para>
-          <num>(c)</num>
-          <text>Sewer root control — pest control involving the control of roots in sewer lines.</text>
-        </para>
+        <text>Wood treatment. This category authorizes pest control for the preservation of wood or wood products, including utility pole maintenance, and includes, but is not limited to, pressure treatments, dipping, soaking, diffusion, injection, and topical applications.</text>
       </para>
       <para>
         <num>(12)</num>
@@ -1007,6 +1093,26 @@
       <para>
         <num>(13)</num>
         <text>Aerial. This category authorizes a pest control applicator or public agency applicator to perform pest control by fixed-wing or rotary aircraft to any crop or land area.</text>
+      </para>
+      <para>
+        <num>(14)</num>
+        <text>Fumigation. This category authorizes a pest control applicator, pest control consultant, or public agency applicator to perform pest control via fumigation. Subcategories are as follows.</text>
+        <para>
+          <num>(a)</num>
+          <text>Agricultural Non-Soil Fumigation. This subcategory authorizes a pest control applicator, public agency applicator, or pest control consultant to perform pest control on, in, or around stored grain to prevent insect and rodent damage, including the use of a fumigant for this purpose.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Agricultural Soil Fumigation. This subcategory authorizes a pest control applicator, public agency applicator, or pest control consultant to perform pest control on soil to control or prevent pests including the use of a fumigant for this purpose.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Structural Fumigation. This subcategory authorizes pest control involving the use of a fumigant to treat structures or commodities.</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>Sewer Root Control. This subcategory authorizes pest control involving the control of roots in sewer lines including the use of a fumigant for this purpose.</text>
+        </para>
       </para>
     </para>
     <para>
@@ -1073,7 +1179,261 @@
       <num>D.</num>
       <text>If an application for renewal of a Pest Control Applicator or Pest Control Consultant Certificate is received by the Department more than 30 days after the expiration date of the certificate, the applicant is subject to a $30 late fee.</text>
     </para>
-    <annotations/>
+    <para>
+      <num>E.</num>
+      <text>Commercial Core and Category Standards. The Department requires that a pest control applicator, pest control consultant, and public agency applicator demonstrate the requisite knowledge and competency specified in <cite path="15|05|01|.08|E.|(15)">§E(15) of this regulation</cite> and that of any of the following categories of pest control in which the person is certified or seeking certification.</text>
+      <para>
+        <num>(1)</num>
+        <text>Agriculture.</text>
+        <para>
+          <num>(a)</num>
+          <text>Agricultural Plant. Applicators must demonstrate practical knowledge of crops, grasslands, and non-crop agricultural lands and the specific pests of those areas on which they may be using restricted use pesticides. The importance of such competency is amplified by the extensive areas involved, the quantities of pesticides needed, and the ultimate use of many commodities such as food and feed. The required knowledge includes preharvest intervals, restricted entry intervals, phytotoxicity, potential for environmental contamination such as soil and water problems, non-target injury, and other problems resulting from the use of restricted use pesticides in agricultural areas. The required knowledge also includes the potential for phytotoxicity due to a wide variety of plants to be protected, for drift, for persistence beyond the intended period of pest control, and for non-target exposures.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Agricultural Animal. Applicators must demonstrate practical knowledge of such animals and their associated pests. The required knowledge includes specific pesticide toxicity and residue potential, and the hazards associated with such factors as formulation, application techniques, age of animals, stress, and extent of treatment.</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Forest. Applicators must demonstrate practical knowledge of types of forests, forest nurseries, and seed production within the jurisdiction of the certifying authority and the pests involved. The required knowledge includes the cyclic occurrence of certain pests and specific population dynamics as a basis for programming pesticide applications, the relevant organisms causing harm and their vulnerability to the pesticides to be applied, how to determine when pesticide use is proper, selection of application method and proper use of application equipment to minimize non-target exposures, and appropriate responses to meteorological factors and adjacent land use. The required knowledge also includes the potential for phytotoxicity due to a wide variety of plants to be protected, for drift, for persistence beyond the intended period of pest control, and for nontarget exposures.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Ornamental or Turf.</text>
+        <para>
+          <num>(a)</num>
+          <text>Ornamental Exterior. Applicators must demonstrate practical knowledge of pesticide problems associated with the production and maintenance of ornamental plants. The required knowledge includes the potential for phytotoxicity due to a wide variety of plants to be protected, for drift, for persistence beyond the intended period of pest control, and for non-target exposures. Because of the frequent proximity of human habitations to application activities, applicators in this category must demonstrate practical knowledge of application methods that will minimize or prevent hazards to humans, pets, and other domestic animals.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Ornamental Interior. Applicators must demonstrate practical knowledge of pesticide problems associated with the production and maintenance of ornamental plants in interior landscapes. The required knowledge includes the potential for phytotoxicity due to a wide variety of plants to be protected, for drift, for persistence beyond the intended period of pest control, and for non-target exposures. Because of the frequent proximity of human habitations to application activities, applicators in this category must demonstrate practical knowledge of application methods that will minimize or prevent hazards to humans, pets, and other domestic animals.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Turf. Applicators must demonstrate practical knowledge of pesticide problems associated with the production and maintenance of turf.  The required knowledge includes the potential for phytotoxicity due to a wide variety of plants to be protected, for drift, for persistence beyond the intended period of pest control, and for non-target exposures. Because of the frequent proximity of human habitations to application activities, applicators in this category must demonstrate practical knowledge of application methods that will minimize or prevent hazards to humans, pets, and other domestic animals.</text>
+        </para>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Seed Treatment. Applicators must demonstrate practical knowledge including recognizing types of seeds to be treated, the effects of carriers and surface-active agents on pesticide binding and germination, the hazards associated with handling, sorting and mixing, and misuse of treated seed, the importance of proper application techniques to avoid harm to non-target organisms, and the proper disposal of unused treated seeds.</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>Aquatic. Applicators must demonstrate practical knowledge of the characteristics of various aquatic use situations, the potential for adverse effects on non-target plants, fish, birds, beneficial insects and other organisms in the immediate aquatic environment and downstream, and the principles of limited area application.</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>Right of Way and Weed. Applicators must demonstrate practical knowledge of the types of environments (terrestrial and aquatic) traversed by rights-of-way, recognition of target pests, and techniques to minimize non-target exposure, runoff, drift, and excessive foliage destruction. The required knowledge also includes the potential for phytotoxicity due to a wide variety of plants and pests to be controlled, and for persistence beyond the intended period of pest control.</text>
+      </para>
+      <para>
+        <num>(7)</num>
+        <text>Industrial, Institutional, and Health Related Pest Control.</text>
+        <para>
+          <num>(a)</num>
+          <text>General Pest Control. Applicators must demonstrate a practical knowledge of general industrial, institutional, and structural pests, including recognizing those pests and signs of their presence, their habitats, their life cycles, biology, and behavior as it may be relevant to problem identification and control. Applicators must demonstrate practical knowledge of types of formulations appropriate for control of general industrial, institutional and structural pests, and methods of application that avoid contamination of food, minimize damage to and contamination of areas treated, minimize acute and chronic exposure of people and pets, and minimize environmental impacts of outdoor applications.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Wood Destroying Insects. Applicators must demonstrate a practical knowledge of industrial, institutional, and structural wood destroying pests, including recognizing those pests and signs of their presence, their habitats, their life cycles, biology, and behavior as it may be relevant to problem identification and control. Applicators must demonstrate practical knowledge of types of formulations appropriate for control of industrial, institutional and structural wood destroying pests, and methods of application that avoid contamination of food, minimize damage to and contamination of areas treated, minimize acute and chronic exposure of people and pets, and minimize environmental impacts of outdoor applications.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Wildlife Control. Applicators must demonstrate a practical knowledge of industrial, institutional, and structural pests involving birds, mammals, reptiles, and other wildlife not covered by the rodent control category, including recognizing those pests and signs of their presence, their habitats, their life cycles, biology, and behavior as it may be relevant to problem identification and control. Applicators must demonstrate practical knowledge of types of formulations appropriate for control of industrial, institutional and structural pests involving birds, mammals, reptiles, and other wildlife not covered by the rodent control category, and methods of application that avoid contamination of food, minimize damage to and contamination of areas treated, minimize acute and chronic exposure of people and pets, and minimize environmental impacts of outdoor applications.</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>Rodent Control. Applicators must demonstrate a practical knowledge of industrial, institutional, and structural pests, including recognizing those pests and signs of their presence, their habitats, their life cycles, biology, and behavior as it may be relevant to problem identification and control. Applicators must demonstrate practical knowledge of types of formulations appropriate for control of industrial, institutional and structural pests, and methods of application that avoid contamination of food, minimize damage to and contamination of areas treated, minimize acute and chronic exposure of people and pets, and minimize environmental impacts of outdoor applications.</text>
+        </para>
+      </para>
+      <para>
+        <num>(8)</num>
+        <text>Public Health Pest Control. Applicators must demonstrate a practical knowledge of industrial, institutional, and structural pests involving those of public health concern including mosquitoes and ticks, including recognizing those pests and signs of their presence, their habitats, their life cycles, biology, and behavior as it may be relevant to problem identification and control. Applicators must demonstrate practical knowledge of types of formulations appropriate for control of industrial, institutional and structural pests involving those of public health concern including mosquitoes and ticks, and methods of application that avoid contamination of food, minimize damage to and contamination of areas treated, minimize acute and chronic exposure of people and pets, and minimize environmental impacts of outdoor applications.</text>
+      </para>
+      <para>
+        <num>(9)</num>
+        <text>Regulatory. Applicators must demonstrate practical knowledge of regulated pests, applicable laws relating to quarantine and other regulation of regulated pests, and the potential impact on the environment of restricted use pesticides used in suppression and eradication programs. They must demonstrate knowledge of factors influencing introduction, spread, and population dynamics of regulated pests. This category is only issued to employees of public agencies for enforcement of government mandated programs. Certified Applicators in this category must pass one of the State approved categories of pest control related to their enforcement program.</text>
+      </para>
+      <para>
+        <num>(10)</num>
+        <text>Demonstration and Research. Applicators must demonstrate practical knowledge of the potential problems, pests, and population levels reasonably expected to occur in a demonstration situation and the effects of restricted use pesticides on target and non-target organisms. In addition, they must demonstrate competence in each pest control category applicable to their demonstrations.</text>
+      </para>
+      <para>
+        <num>(11)</num>
+        <text>Wood Treatment. Applicators must demonstrate a practical knowledge of industrial, institutional, and structural pests, including recognizing those pests and signs of their presence, their habitats, their life cycles, biology, and behavior as it may be relevant to problem identification and control. Applicators must demonstrate practical knowledge of types of formulations appropriate for control of industrial, institutional and structural pests, and methods of application that avoid contamination of food, minimize damage to and contamination of areas treated, minimize acute and chronic exposure of people and pets, and minimize environmental impacts of outdoor applications.</text>
+      </para>
+      <para>
+        <num>(12)</num>
+        <text>Consultant. This category authorizes a pest control consultant to perform pest identification, provide technical advice on pest control procedures, and make pesticide recommendations. Certification in this category is based on experience or education, and passing the certification examinations in those categories of pest control that consulting services will be offered. Consultants only make pest control recommendations and do not apply pesticides themselves.</text>
+      </para>
+      <para>
+        <num>(13)</num>
+        <text>Aerial. Applicators must demonstrate knowledge and competence of aerial pesticide applications as stated in 40 CFR 171.103 aerial category.</text>
+      </para>
+      <para>
+        <num>(14)</num>
+        <text>Fumigation. Applicators in this category must demonstrate the knowledge and competence to use fumigant pesticides as stated in 40 CFR 171.103 Non-soil fumigation and Soil Fumigation Categories in addition to the area competencies listed in the subcategories below:</text>
+        <para>
+          <num>(a)</num>
+          <text>Agricultural Non-Soil Fumigation. Applicators must demonstrate practical knowledge of the pest problems and pest control practices associated with performing fumigation applications of pesticides to sites other than soil involving pests of grain silos, fruit and grain storage.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Agricultural Soil Fumigation. Applicators that use pesticides to fumigate soil must demonstrate practical knowledge of the pest problems and pest control practices associated with performing fumigation applications to sites including soil.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Structural Fumigation. Applicators must demonstrate practical knowledge of the pest problems and pest control practices associated with performing fumigation applications of pesticides to sites other than soil involving pests of structures and commodities.</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>Sewer Root Control. Applicators must demonstrate practical knowledge of the pest problems and pest control practices associated with performing fumigation applications of restricted use pesticides to sites other than soil involving sewer roots.</text>
+        </para>
+      </para>
+      <para>
+        <num>(15)</num>
+        <text>Core Standards. Applicators shall demonstrate the knowledge and competency set forth in 40 CFR §171.103(c) Core Standards, which is incorporated by reference, as amended.</text>
+      </para>
+    </para>
+    <para>
+      <num>F.</num>
+      <text>Standards for Examinations.</text>
+      <para>
+        <num>(1)</num>
+        <text>Examination standards. The Department shall ensure that examinations conform to all of the following standards:</text>
+        <para>
+          <num>(a)</num>
+          <text>Examinations must be presented and answered in writing and are closed book.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Examinations must consist of 50 multiple choice questions and candidates must answer at least 35 of the 50 questions correctly to pass the exam.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>The time limit for examinations is 2 hours.</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>Examinations must be proctored by an individual designated by the certifying authority who is not seeking certification at any examination session that the person is proctoring.</text>
+        </para>
+        <para>
+          <num>(e)</num>
+          <text>Each person seeking certification must present, at the time of examination, a valid, government issued photo identification or other form of similarly reliable identification such as state issued identification card, social security card, bank checks, library cards or any form of photo identification authorized by the Department as proof of identity and age to be eligible for certification.</text>
+        </para>
+        <para>
+          <num>(f)</num>
+          <text>Cellular phones are not permitted inside the examination location.</text>
+        </para>
+        <para>
+          <num>(g)</num>
+          <text>Calculators are permitted during the examination provided the calculator is not located on a cellular or communication device.</text>
+        </para>
+        <para>
+          <num>(h)</num>
+          <text>Candidates shall be monitored throughout the examination period.</text>
+        </para>
+        <para>
+          <num>(i)</num>
+          <text>Candidates shall be instructed in examination procedures before beginning the examination.</text>
+        </para>
+        <para>
+          <num>(j)</num>
+          <text>Examinations are kept secure before, during, and after the examination period. Candidates may have access to the examination only in the presence of the proctor.</text>
+        </para>
+        <para>
+          <num>(k)</num>
+          <text>Candidates may not have verbal or non-verbal communication with anyone other than the proctor during the examination period.</text>
+        </para>
+        <para>
+          <num>(l)</num>
+          <text>Candidates may not bring any reference materials to the examination. Candidates may only use reference material provided to them as part of the examination packet and this material must be collected at the end of the examination.</text>
+        </para>
+        <para>
+          <num>(m)</num>
+          <text>No portion of the examination or any associated reference materials provided as part of the examination packet may be copied or retained by any person other than a person authorized by the Department to copy or retain the examination or any associated reference materials.</text>
+        </para>
+        <para>
+          <num>(n)</num>
+          <text>The examination proctor shall report to the Department any examination administration inconsistencies or irregularities, including but not limited to:</text>
+          <para>
+            <num>(i)</num>
+            <text>Cheating;</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>Use of unauthorized materials; and</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>Attempts to copy or retain the examination.</text>
+          </para>
+        </para>
+        <para>
+          <num>(o)</num>
+          <text>Examination must be conducted in accordance with any other requirements deemed as related to examination administration.</text>
+        </para>
+        <para>
+          <num>(p)</num>
+          <text>The Department notifies each candidate of their exam results.</text>
+        </para>
+        <para>
+          <num>(q)</num>
+          <text>Certification exams in Maryland are based upon pesticide applicator training manuals developed by the Pesticide Safety Education Program (PSEP) program at Cornell University, University of Maryland Extension at University of Maryland, Maryland Department of Agriculture and Pesticide Educational Resources Collaborative at Washington State University.</text>
+        </para>
+        <para>
+          <num>(r)</num>
+          <text>Subject areas include laws and regulations, label comprehension, rates, treated area, environmental concerns, first aid, safety, biology and life cycle of organisms, identification of pests and pesticides, equipment, application methods, behavior and signs, WPS and Ag Pest Control related standards.</text>
+        </para>
+      </para>
+    </para>
+    <para>
+      <num>G.</num>
+      <text>Standards for Recertification.</text>
+      <para>
+        <num>(1)</num>
+        <text>Continuing Education Course Evaluation. Courses are evaluated by a Departmental review of the program agenda to ensure that the program will provide applicators with the education to continue to show competency in commercial core and any pertinent application categories as provided in the category standards.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Credits. Continuing Education Credits will be awarded at a rate of 1 credit/unit per 30 minutes of Departmental approved continuing education.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Ensuring Standards. The Department may send representatives to observe continuing education courses to ensure compliance with the approved program agenda. Failure to comply with the approved Departmental agenda shall result in penalties such as rescinding course approval.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Continuing Education Providers. Continuing education course providers must verify attendance of certified applicators for the entirety of the course.</text>
+      </para>
+    </para>
+    <para>
+      <num>H.</num>
+      <text>Quantity of Education Required.</text>
+      <para>
+        <num>(1)</num>
+        <text>The following are the quantities of approved Continuing Education Units/Credits required for recertification. Applicators must obtain credits in categories that they are currently certified in the following amounts:</text>
+        <para>
+          <num>(a)</num>
+          <text>Categories 1, 3, 7, 8, 9, 10, 13, and 14 set forth in <cite path="15|05|01|.08|E.">§E of this regulation</cite> must obtain 8 credits in aggregate within categories they possess once per licensing year.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Categories 2, 5, and 6 set forth in <cite path="15|05|01|.08|E.">§E of this regulation</cite> must obtain 6 credits in aggregate within categories they possess once per licensing year.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Categories 4 and 11 set forth in <cite path="15|05|01|.08|E.">§E of this regulation</cite> must obtain 4 credits in aggregate within categories they possess once every 3 years.</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Credits from Core approved classes may be applied to recertification in any category.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|25-191-F" target-path="15|05|01|.08" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -1081,7 +1441,7 @@
     <heading>Examinations for Certification of Pest Control Applicator, Pest Control Consultant, and Public Agency Applicator.</heading>
     <para>
       <num>A.</num>
-      <text>Each applicant for certification shall pass a written examination, given by the Department, in each category for which the applicant qualifies. Each applicant shall apply to the Department at least 1 month before the scheduled examination date and specify the category in which the applicant seeks to be certified.</text>
+      <text>Each applicant for certification shall pass a written examination, given by the Department, in each category for which the applicant qualifies. Each applicant shall pass the written core examination given by the Department. Each applicant shall apply to the Department at least 1 month before the scheduled examination date and specify the category in which the applicant seeks to be certified.</text>
     </para>
     <para>
       <num>B.</num>
@@ -1103,7 +1463,9 @@
       <num>F.</num>
       <text>An individual who passes an examination, but does not complete the other requirements for certification within 1 year from the date of the examination, shall be required by the Department to retake the examination.</text>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|25-191-F" target-path="15|05|01|.09" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -1220,7 +1582,7 @@
     <text>Each licensee and permit holder shall maintain for 2 years records of each pest identification, pesticide recommendation, or pesticide application, and shall make these records immediately available, on request, to the Department. The following information shall be recorded, when applicable:</text>
     <para>
       <num>A.</num>
-      <text>Name of applicator or consultant;</text>
+      <text>Name of applicator or consultant and certification number;</text>
     </para>
     <para>
       <num>B.</num>
@@ -1236,15 +1598,15 @@
     </para>
     <para>
       <num>E.</num>
-      <text>Address of treated property;</text>
+      <text>Address of property where pesticide has been applied;</text>
     </para>
     <para>
       <num>F.</num>
-      <text>Name of owner or tenant of property;</text>
+      <text>Name of owner or tenant of property where pesticide has been applied and the owner’s or tenant’s address if the person’s address is different than the treated property;</text>
     </para>
     <para>
       <num>G.</num>
-      <text>Common name and EPA registration number of pesticide or pesticides used or recommended;</text>
+      <text>Common or brand name and EPA registration number of pesticide or pesticides used or recommended;</text>
     </para>
     <para>
       <num>H.</num>
@@ -1260,13 +1622,19 @@
     </para>
     <para>
       <num>K.</num>
-      <text>Time of day of application; and</text>
+      <text>Time of day of application;</text>
     </para>
     <para>
       <num>L.</num>
-      <text>The direction and estimated velocity of the wind at the site when the pesticide was applied, although this information need not be recorded if the application consists of baits in bait stations or is made in, or within 3 feet of, a structure.</text>
+      <text>The direction and estimated velocity of the wind at the site when the pesticide was applied, although this information need not be recorded if the application consists of baits in bait stations or is made in, or within 3 feet of, a structure; and</text>
     </para>
-    <annotations/>
+    <para>
+      <num>M.</num>
+      <text>If required by the label, confirmation that a sensitive crop locator was used.</text>
+    </para>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|25-191-F" target-path="15|05|01|.12" type="History" display="false"/>
+    </annotations>
   </section>
   <section cache:ref-path="15|05|01|.13">
     <prefix>Regulation</prefix>
@@ -1329,7 +1697,7 @@
       <text>Records. A person who sells or distributes restricted use pesticides shall maintain records, as indicated below, on the sale or distribution of each restricted use pesticide. These records shall be held for 2 years, and shall be available, on request, to the Department. The following information shall be recorded:</text>
       <para>
         <num>(1)</num>
-        <text>Name of pesticide or pesticides sold or distributed, including formulation;</text>
+        <text>Name and EPA Registration Number of pesticide or pesticides sold or distributed, including formulation;</text>
       </para>
       <para>
         <num>(2)</num>
@@ -1341,14 +1709,20 @@
       </para>
       <para>
         <num>(4)</num>
-        <text>Name and address of purchaser or receiver; and</text>
+        <text>Name and address of purchaser or receiver;</text>
       </para>
       <para>
         <num>(5)</num>
-        <text>Name and address of the certified applicator, if different from <cite path="15|05|01|.13|E.|(4)">§E(4) of this regulation</cite>.</text>
+        <text>Name and address of the certified applicator, if different from <cite path="15|05|01|.13|E.|(4)">§E(4) of this regulation</cite>; and</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>Categories of pest control certification.</text>
       </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|25-191-F" target-path="15|05|01|.13" type="History" display="false"/>
+    </annotations>
   </section>
   <section cache:ref-path="15|05|01|.14">
     <prefix>Regulation</prefix>
@@ -2061,6 +2435,7 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1993-10-25" discontinuity="true">Chapter revised effective October 25, 1993 (20:21 Md. R. 1657)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2013-07-08"><cite path="|15|05|01|.01|B.">Regulation .01B</cite> amended effective July 8, 2013 (40:13 Md. R. 1076)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2008-04-07"><cite path="|15|05|01|.02|B.">Regulation .02B</cite> amended effective February 14, 1994 (21:3 Md. R. 194); April 7, 2008 (35:7 Md. R. 751)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|15|05|01|.02|C.">Regulation .02C</cite> amended effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2017-03-27"><cite path="|15|05|01|.02|D.">Regulation .02D</cite> adopted effective March 27, 2017 (44:6 Md. R. 328)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2018-10-08"><cite path="|15|05|01|.02|D.">Regulation .02D</cite> amended as an emergency provision effective July 6, 2018 (45:15 Md. R. 723); amended permanently effective October 8, 2018 (45:20 Md. R. 919)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2018-10-08"><cite path="|15|05|01|.02|E.">Regulation .02E</cite> repealed as an emergency provision effective July 6, 2018 (45:15 Md. R. 723); repealed permanently effective October 8, 2018 (45:20 Md. R. 919)</annotation>
@@ -2068,16 +2443,25 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2006-04-10"><cite path="|15|05|01|.03|C.">Regulation .03C</cite>, F amended effective April 10, 2006 (33:7 Md. R. 674)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2006-04-10"><cite path="|15|05|01|.04|A.">Regulation .04A</cite> amended effective April 10, 2006 (33:7 Md. R. 674)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2011-01-13"><cite path="|15|05|01|.04|A.">Regulation .04A</cite> amended as an emergency provision effective October 1, 2010 (37:23 Md. R. 1608); amended permanently effective January 13, 2011 (38:1 Md. R. 11)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|15|05|01|.04|A.">Regulation .04A</cite> amended effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2003-08-18"><cite path="|15|05|01|.06|E.">Regulation .06E</cite> repealed effective August 18, 2003 (30:16 Md. R. 1076)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|15|05|01|.07">Regulation .07</cite> amended effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2006-04-10"><cite path="|15|05|01|.07|C.">Regulation .07C</cite> amended effective April 10, 2006 (33:7 Md. R. 674)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|15|05|01|.08">Regulation .08</cite> amended effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2009-11-16"><cite path="|15|05|01|.08|A.">Regulation .08A</cite> amended effective April 10, 2006 (33:7 Md. R. 674); November 16, 2009 (36:23 Md. R. 1818)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2006-04-10"><cite path="|15|05|01|.08|B.">Regulation .08B</cite> amended effective August 18, 2003 (30:16 Md. R. 1076); April 10, 2006 (33:7 Md. R. 674)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2011-01-13"><cite path="|15|05|01|.08|D.">Regulation .08D</cite> adopted as an emergency provision effective October 1, 2010 (37:23 Md. R. 1608); amended permanently effective January 13, 2011 (38:1 Md. R. 11)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|15|05|01|.09|A.">Regulation .09A</cite> amended effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2011-01-13"><cite path="|15|05|01|.09|D.">Regulation .09D</cite> amended as an emergency provision effective October 1, 2010 (37:23 Md. R. 1608); amended permanently effective January 13, 2011 (38:1 Md. R. 11)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2006-04-10"><cite path="|15|05|01|.10">Regulation .10</cite> amended effective April 10, 2006 (33:7 Md. R. 674)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2003-08-18"><cite path="|15|05|01|.10|B.">Regulation .10B</cite> amended effective August 18, 2003 (30:16 Md. R. 1076)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2011-01-13"><cite path="|15|05|01|.10|E.">Regulation .10E</cite> adopted as an emergency provision effective October 1, 2010 (37:23 Md. R. 1608); amended permanently effective January 13, 2011 (38:1 Md. R. 11)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|15|05|01|.12|A.">Regulation .12A</cite> amended effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2011-01-13"><cite path="|15|05|01|.12|D.">Regulation .12D</cite> amended as an emergency provision effective October 1, 2010 (37:23 Md. R. 1608); amended permanently effective January 13, 2011 (38:1 Md. R. 11)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|15|05|01|.12|E.">Regulation .12E</cite>, F, G amended effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|15|05|01|.12|K.">Regulation .12K</cite>, L amended effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|15|05|01|.12|M.">Regulation .12M</cite> adopted effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|15|05|01|.13|E.">Regulation .13E</cite> amended effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2013-07-08"><cite path="|15|05|01|.14|C.">Regulation .14C</cite>, D, E adopted effective July 8, 2013 (40:13 Md. R. 1076)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2019-11-18"><cite path="|15|05|01|.17|A.">Regulation .17A</cite> amended effective November 18, 2019 (46:23 Md. R. 1067)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2006-04-10"><cite path="|15|05|01|.18|A.">Regulation .18A</cite> amended effective February 14, 1994 (21:3 Md. R. 194); April 10, 2006 (33:7 Md. R. 674)</annotation>

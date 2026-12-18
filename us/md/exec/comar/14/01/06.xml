@@ -2,10 +2,211 @@
 <container xmlns="https://open.law/schemas/library" xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:codified="https://open.law/schemas/codified" xmlns:codify="https://open.law/schemas/codify" xmlns:xi="http://www.w3.org/2001/XInclude">
   <prefix>Chapter</prefix>
   <num>06</num>
-  <heading>Conditions for Payment of Voluntary Assignment of Lottery Prizes Under Judicial Order</heading>
-  <reason>Repealed</reason>
+  <heading>Implementation and Monitoring of Upper Payment Limits</heading>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.01</num>
+    <heading>Scope.</heading>
+    <para>
+      <num>A.</num>
+      <text>These regulations establish mechanisms for implementing and monitoring upper payment limits for eligible governmental entities.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>The terms defined in <cite path="14.01.05.01">COMAR 14.01.05.01</cite> apply to this chapter.</text>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>These regulations apply to prescription drug products that are:</text>
+      <para>
+        <num>(1)</num>
+        <text>Purchased or paid for by a unit of State or local government or an organization on behalf of a unit of State or local government, including:</text>
+        <para>
+          <num>(a)</num>
+          <text>State or county correctional facilities;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>State hospitals; and</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Health clinics at State institutions of higher education; or</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Paid for through a health benefit plan on behalf of a unit of State or local government, including a county, bicounty, or municipal employee health benefit plan.</text>
+      </para>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>These regulations do not apply to:</text>
+      <para>
+        <num>(1)</num>
+        <text>The Maryland State Medical Assistance Program;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Eligible governmental entities that provide health benefits through a Self-Insured Employer Group Waiver Plan (EGWP);</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>The Maryland AIDS Drug Assistance Program (MDAP);</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Eligible government entities that receive Medicaid prices; or</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>Eligible government entities that purchase prescription drug products under the 340B program.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-075-F" target-path="14|01|06" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section cache:ref-path="14|01|06|.02">
+    <prefix>Regulation</prefix>
+    <num>.02</num>
+    <heading>Contracting and Initial Reporting Requirements.</heading>
+    <para>
+      <num>A.</num>
+      <text>An eligible governmental entity shall require that the provisions specified in <cite path="14|01|06|.02|B.">§B of this regulation</cite> be included in all contracts:</text>
+      <para>
+        <num>(1)</num>
+        <text>Through which prescription drug products are paid for or purchased by, or on behalf of, the eligible governmental entity;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>That are executed or amended on or after January 1, 2028, and take effect on or after January 1, 2028.</text>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>All contracts through which prescription drug products are paid for or purchased by, or on behalf of, an eligible governmental entity shall include the following provision in this, or substantially similar, form:</text>
+      <text>“The Contractor shall comply with all federal, State, and local laws, regulations, and ordinances applicable to its activities and obligations under this Contract, including any Maryland upper payment limits promulgated in regulation and in effect during the term of the Contract.”</text>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>The Board shall develop a Reporting Submission Manual that contains the forms, technical specifications, calculations, and required reports for submitting the information and data required under §§D, E, and F of this regulation.</text>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>Within 30 days of executing or amending a contract that contains the terms required in <cite path="14|01|06|.02|B.">§B of this regulation</cite>, an eligible governmental entity shall certify, on the form provided that:</text>
+      <para>
+        <num>(1)</num>
+        <text>The contract contains the specified terms; and</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The effective date and duration of the contract.</text>
+      </para>
+    </para>
+    <para>
+      <num>E.</num>
+      <text>By December 31, 2026, an eligible governmental entity shall submit to the Board information detailing the value of and contracting cycles for contracts through which prescription drug products are paid for or purchased by, or on behalf of, the eligible governmental entity including health benefit plans.</text>
+    </para>
+    <para>
+      <num>F.</num>
+      <text>On an annual basis, an eligible governmental entity shall report to the Board by April 1:</text>
+      <para>
+        <num>(1)</num>
+        <text>Total prescription drug budget for the prior calendar year;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The sum of total gross spending for all prescription drug products; and</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Total rebates, discounts, and price concessions received for the prescription drug contract.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-075-F" target-path="14|01|06" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.03</num>
+    <heading>Application of Upper Payment Limits.</heading>
+    <para>
+      <num>A.</num>
+      <text>This chapter and <cite path="|14.01.07">COMAR 14.01.07</cite> do not prohibit a pharmacy benefit manager, third party administrator, vendor, or other entity from negotiating and applying more favorable rates.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>An upper payment limit established under <cite path="|14.01.07">COMAR 14.01.07</cite> shall apply to all payments for drugs dispensed, administered, or purchased on or after the effective date of the upper payment limit.</text>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>After an eligible governmental entity has executed or amended a contract that contains the terms required in <cite path="|14|01|06|.02|B.">Regulation .02B of this chapter</cite>, and that contract is in effect, the eligible governmental entity shall comply with all upper payment limits established by the Board in <cite path="|14.01.07">COMAR 14.01.07</cite> in effect during the term of the contract.</text>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-075-F" target-path="14|01|06" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.04</num>
+    <heading>UPL Monitoring and Data Reporting.</heading>
+    <para>
+      <num>A.</num>
+      <text>For each prescription drug product for which a UPL has been established and is in effect, an eligible governmental entity subject to that UPL shall report the following data for the prescription drug product:</text>
+      <para>
+        <num>(1)</num>
+        <text>Total gross spend to the eligible governmental entity;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Final net cost to the eligible governmental entity;</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Final net system ingredient cost;</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Formulary placement, if applicable, of the drug subject to the UPL before implementation and after implementation;</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>Units paid for or purchased in the preceding 12 months; and</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>For payors:</text>
+        <para>
+          <num>(a)</num>
+          <text>For each enrollee, calculate and report the GovUPLs in effect during the prior calendar year; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Calculate and report a weighted average of all GovUPLs for prescription drug products used during the reporting period based on utilization (multiply each GovUPL by its assigned weight (the percent of usage of the GovUPL), sum those products together).</text>
+        </para>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>The eligible governmental entity shall submit the data report to the Board:</text>
+      <para>
+        <num>(1)</num>
+        <text>By April 1, following the end of the first calendar year in which the eligible governmental entity is subject to the UPL; and</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>By April 1, for each subsequent calendar year in which the eligible governmental entity is subject to the UPL.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-075-F" target-path="14|01|06" type="History" display="false"/>
+    </annotations>
+  </section>
   <annotations>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2008-06-02">Effective date: June 2, 2008 (35:11 Md. R. 1042)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2013-03-01" discontinuity="true">Chapter repealed as an emergency provision effective March 1, 2013 (40:7 Md. R. 608)</annotation>
+    <annotation managed="false" type="Authority" dest="container">Health-General Article, §§ 21-2C-03(f)(1), 21-2C-08(b), 21-2C-14, 21-2C-16, Annotated Code of Maryland</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10">Effective date: December 10, 2026 (53:24 Md. R. 1207)</annotation>
   </annotations>
+  <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-075-F" target-path="14|01|06" type="History" display="false"/>
 </container>

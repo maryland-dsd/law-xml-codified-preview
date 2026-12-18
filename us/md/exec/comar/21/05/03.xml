@@ -159,7 +159,11 @@
           </para>
           <para>
             <num>(iv)</num>
-            <text>The amount or percentage of subcontract dollars placed with Maryland small businesses and Maryland MBEs.</text>
+            <text>The amount or percentage of subcontract dollars placed with Maryland small businesses and Maryland MBEs; and</text>
+          </para>
+          <para>
+            <num>(v)</num>
+            <text>The offeror’s intended number of interns or apprentices to perform work on the contract, in accordance with <cite path="|21.11.18">COMAR 21.11.18</cite>.</text>
           </para>
         </para>
         <para>
@@ -306,6 +310,7 @@
     </para>
     <annotations>
       <annotation app="2026-08-31" doc="Maryland Register, Volume 53, Issue 17" eff="2026-08-31" path="regulations|final|26-029-F" target-path="21|05|03|.03" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-155-F" target-path="21|05|03|.03" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -627,7 +632,7 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2023-09-18"><cite path="|21|05|03|.02|A.">Regulation .02A</cite> amended effective May 2, 2022 (49:9 Md. R. 531); September 18, 2023 (50:18 Md. R. 800)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1989-06-26"><cite path="|21|05|03|.02|G.">Regulation .02G</cite> amended as an emergency provision effective April 7, 1989 (16:8 Md. R. 906); amended permanently effective June 26, 1989 (16:12 Md. R. 1338)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2020-06-29"><cite path="|21|05|03|.02|G.">Regulation .02G</cite> amended effective January 26, 1998 (25:2 Md. R. 79); March 11, 2019 (46:5 Md. R. 310); June 29, 2020 (47:13 Md. R. 643)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2019-03-11"><cite path="|21|05|03|.03|A.">Regulation .03A</cite> amended effective October 12, 1996 (23:20 Md. R. 1426); March 11, 2019 (46:5 Md. R. 310)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|21|05|03|.03|A.">Regulation .03A</cite> amended effective October 12, 1996 (23:20 Md. R. 1426); March 11, 2019 (46:5 Md. R. 310); December 10, 2026 (53:24 Md. R. 1207)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-08-31"><cite path="|21|05|03|.03|C.">Regulation .03C</cite> amended effective May 2, 2022 (49:9 Md. R. 531); August 31, 2026 (53:17 Md. R. 711)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2023-12-25"><cite path="|21|05|03|.03|F.">Regulation .03F</cite> amended effective December 25, 2023 (50:25 Md. R. 1090)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-08-31"><cite path="|21|05|03|.03|G.">Regulation .03G</cite> amended effective November 7, 2005 (32:22 Md. R. 1759); April 7, 2008 (35:7 Md. R. 751); August 31, 2026 (53:17 Md. R. 711)</annotation>

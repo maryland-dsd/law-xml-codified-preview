@@ -2,14 +2,217 @@
 <container xmlns="https://open.law/schemas/library" xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:codified="https://open.law/schemas/codified" xmlns:codify="https://open.law/schemas/codify" xmlns:xi="http://www.w3.org/2001/XInclude">
   <prefix>Chapter</prefix>
   <num>07</num>
-  <heading>Agency Procedures Under The Public Information Act</heading>
-  <reason>Repealed</reason>
+  <heading>Upper Payment Limit</heading>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.01</num>
+    <heading>Upper Payment Limit for Jardiance (empagliflozin).</heading>
+    <para>
+      <num>A.</num>
+      <text>Upper Payment Limit and Effective Date.</text>
+      <para>
+        <num>(1)</num>
+        <text>The Board establishes an upper payment limit (UPL) for Jardiance (empagliflozin) set at:</text>
+        <para>
+          <num>(a)</num>
+          <text>$6.80 per unit (pill); or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>$204 per 30-day supply.</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>This upper payment limit applies to purchases and payor reimbursements by or on behalf of an Eligible Governmental Entity in accordance with the implementation timelines established in <cite path="|14.01.06">COMAR 14.01.06</cite>, and may be applied voluntarily by an Eligible Governmental Entity beginning January 1, 2027.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>An eligible governmental entity shall comply with this upper payment limit as specified in <cite path="14.01.06.03|C.">COMAR 14.01.06.03C</cite>.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>The Board shall publish a list of NDCs subject to this UPL on its website.</text>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Inflation Adjustment.</text>
+      <para>
+        <num>(1)</num>
+        <text>Beginning January 1, 2028, Board staff shall adjust the Jardiance UPL each year to account for inflation.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Board staff shall calculate the inflation-adjusted UPL by multiplying the baseline UPL by the percentage change in CPI-U for the time period running from 18 months before the UPL went into effect to 18 months before the year in which the new UPL is implemented.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>The Board establishes a Baseline UPL for calendar year 2026 for Jardiance set at:</text>
+        <para>
+          <num>(a)</num>
+          <text>$6.60 per unit (pill); or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>$198 per 30-day supply.</text>
+        </para>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>For a UPL that is implemented in a subsequent year (after the baseline), staff calculates the UPL by:</text>
+        <para>
+          <num>(a)</num>
+          <text>Utilizing the Baseline per pill UPL;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Changing that number by the percentage change in the consumer price index for all urban consumers (CPIU) for the time period running from 18 months before the baseline UPL went into effect to 18 months before the year in which the UPL is implemented; and</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Rounding this number up to the nearest 5 cents.</text>
+        </para>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>Board staff shall not adjust a UPL if the adjustment would violate the criteria for setting an upper payment limit set forth in <cite path="14.01.05.02|D.">COMAR 14.01.05.02D</cite>.</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>Board staff shall post the inflation-adjusted UPL on the Board website by July 1, for implementation in the next calendar year.</text>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>Automatic Suspension.</text>
+      <para>
+        <num>(1)</num>
+        <text>By operation of law, the UPL established in §§A and B of this regulation shall be automatically suspended for the time that the prescription drug product is identified by the federal Food and Drug Administration as “currently in shortage” on the prescription drug shortage list.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Board staff shall post notice of the automatic suspension on the Board website.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>The suspension shall be automatically lifted when the prescription drug product is identified as “resolved” by the federal Food and Drug Administration on the prescription drug shortage list.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Board staff shall post notice of the lifting of the automatic suspension on the Board website.</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>The automatic suspension and lifting of the suspension provided for in §§C(1) and (3) of this regulation are self-executing.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-076-F" target-path="14|01|07" type="History" display="false"/>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-090-F" target-path="14|01|07" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.02</num>
+    <heading>Upper Payment Limit for Ozempic (Semaglutide).</heading>
+    <para>
+      <num>A.</num>
+      <text>Upper Payment Limit and Effective Date.</text>
+      <para>
+        <num>(1)</num>
+        <text>The Board establishes an upper payment limit (UPL) for Ozempic (semaglutide), New Drug Application number 209637, set at $274 per 30-day supply.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Board staff shall calculate the NDC-level per-unit UPL and post the per-unit UPL on the Board website.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>This UPL applies to purchases and payor reimbursements by or on behalf of an Eligible Governmental Entity in accordance with the implementation timelines established in <cite path="|14.01.06">COMAR 14.01.06</cite>, and may be applied voluntarily by an Eligible Governmental Entity beginning January 1, 2027.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>An eligible governmental entity shall comply with this upper payment limit as specified in <cite path="14.01.06.03|C.">COMAR 14.01.06.03C</cite>.</text>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Inflation Adjustment.</text>
+      <para>
+        <num>(1)</num>
+        <text>Beginning January 1, 2028, Board staff shall adjust the Ozempic UPL each year to account for inflation.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Board staff shall calculate the inflation-adjusted UPL by multiplying the baseline UPL by the percentage change in CPI-U for the time period running from 18 months before the UPL went into effect to 18 months before the year in which the new UPL is implemented.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>The Board establishes a baseline UPL for calendar year 2027 for Ozempic set at $274 per 30-day supply.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>For a UPL that is implemented in a subsequent year (after the baseline), staff calculates the UPL by:</text>
+        <para>
+          <num>(a)</num>
+          <text>Utilizing the baseline UPL per 30-day supply;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Adjusting that amount by the percentage change in the consumer price index for all urban consumers (CPIU) for the time period running from 18 months before the baseline UPL went into effect to 18 months before the year in which the UPL is implemented; and</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Rounding this number up to the nearest 5 cents.</text>
+        </para>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>Board staff shall not adjust a UPL if the adjustment violates the criteria for setting an upper payment limit set forth in <cite path="14.01.05.02|D.">COMAR 14.01.05.02D</cite>.</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>Board staff shall post the inflation-adjusted UPL on the Board website by July 1, for implementation in the next calendar year.</text>
+      </para>
+      <para>
+        <num>(7)</num>
+        <text>Board staff shall calculate the NDC-level inflation-adjusted per-unit UPL and post the per-unit UPL on the Board website.</text>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>Automatic Suspension.</text>
+      <para>
+        <num>(1)</num>
+        <text>By operation of law, the UPL established in §§A and B of this regulation shall be automatically suspended for the time that the prescription drug product is identified by the federal Food and Drug Administration as “currently in shortage” on the prescription drug shortage list.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Board staff shall post notice of the automatic suspension on the Board website.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>The suspension shall be automatically lifted when the prescription drug product is identified as “resolved” by the federal Food and Drug Administration on the prescription drug shortage list.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Board staff shall post notice of the lifting of the automatic suspension on the Board website.</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>The automatic suspension and lifting of the suspension provided for in §§C(1) and (3) of this regulation are self-executing.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-076-F" target-path="14|01|07" type="History" display="false"/>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-090-F" target-path="14|01|07" type="History" display="false"/>
+    </annotations>
+  </section>
   <annotations>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1981-05-01">Effective date: May 1, 1981 (8:9 Md. R. 802)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1999-03-22">Chapter revised effective March 22, 1999 (26:6 Md. R. 487)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2007-12-17"><cite path="|14|01|07|.02|B.">Regulation .02B</cite> amended effective December 17, 2007 (34:25 Md. R. 2214)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2007-12-17"><cite path="|14|01|07|.07|A.">Regulation .07A</cite> amended effective December 17, 2007 (34:25 Md. R. 2214)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2007-12-17"><cite path="|14|01|07|.13">Regulation .13</cite> amended effective December 17, 2007 (34:25 Md. R. 2214)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2013-03-01" discontinuity="true">Chapter repealed as an emergency provision effective March 1, 2013 (40:7 Md. R. 608)</annotation>
+    <annotation managed="false" type="Authority" dest="container">Health-General Article, §§ 21-2C-03(f)(1), 21-2C-08(b), 21-2C-14, 21-2C-16, Annotated Code of Maryland</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21">Effective date: December 21, 2026 (53:25 Md. R. 1261)</annotation>
   </annotations>
+  <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-076-F" target-path="14|01|07" type="History" display="false"/>
+  <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-090-F" target-path="14|01|07" type="History" display="false"/>
 </container>

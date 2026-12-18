@@ -45,10 +45,22 @@
     </para>
     <para>
       <num>C.</num>
-      <text>An instant bingo machine that does not meet the requirements of <cite path="36|07|01|.01|B.">§B of this regulation</cite> is an illegal electronic gaming device or slot machine.</text>
+      <text>An instant ticket bingo machine may be configured to:</text>
+      <para>
+        <num>(1)</num>
+        <text>Print a paper ticket for each game of instant bingo played; or</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Allow a player to elect whether to receive a printed ticket.</text>
+      </para>
     </para>
     <para>
       <num>D.</num>
+      <text>An instant bingo machine that does not meet the requirements of <cite path="36|07|01|.01|B.">§B of this regulation</cite> is an illegal electronic gaming device or slot machine.</text>
+    </para>
+    <para>
+      <num>E.</num>
       <text>Before allowing an instant bingo machine to be operated under this subtitle, the owner of the instant bingo machine shall be licensed by the Commission as a:</text>
       <para>
         <num>(1)</num>
@@ -63,7 +75,9 @@
         <text>Manufacturer.</text>
       </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-174-F" target-path="36|07|01|.01" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -281,20 +295,40 @@
     </para>
     <para>
       <num>D.</num>
-      <text>Instant bingo machines that are repaired or serve as a replacement shall comply with the technical standards as provided under <cite path="|36.07.06">COMAR 36.07.06</cite>.</text>
+      <text>Instant bingo machines that are repaired or serve as a replacement:</text>
+      <para>
+        <num>(1)</num>
+        <text>Shall comply with the technical standards as provided under <cite path="|36.07.06">COMAR 36.07.06</cite>; and</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>May be configured to:</text>
+        <para>
+          <num>(a)</num>
+          <text>Print a paper ticket for each game of instant bingo played; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Allow a player to elect whether to receive a printed ticket.</text>
+        </para>
+      </para>
     </para>
     <para>
       <num>E.</num>
       <text>An instant bingo machine serving as a replacement under <cite path="36|07|01|.03|A.">§A of this regulation</cite> may operate in the same manner as any instant bingo machine that was in operation by the licensee on February 28, 2008.</text>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-174-F" target-path="36|07|01|.03" type="History" display="false"/>
+    </annotations>
   </section>
   <annotations>
-    <annotation managed="false" type="Authority" dest="container">Criminal Law Article, §§<cite doc="Md. Code" path="gcr|12-301">12-301</cite>.1 and 12-308; <cite doc="Md. Code" path="gsg|9-110">State Government Article, §9-110</cite>; Annotated Code of Maryland; Ch. 603, §6, <br/>Acts of 2012; Ch. 10, §23, Acts of 2018</annotation>
+    <annotation managed="false" type="Authority" dest="container">Criminal Law Article, §§<cite doc="Md. Code" path="gcr|12-301">12-301</cite>.<cite doc="Md. Code" path="gcr|1">1</cite> and <cite doc="Md. Code" path="gcr|12-308">12-308</cite>; <cite doc="Md. Code" path="gsg|9-110">State Government Article, §9-110</cite>; Annotated Code of Maryland; Ch. 603, §6, <br/>Acts of 2012; Ch. 10, §23, Acts of 2018</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container">Effective date:</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2013-12-12">Regulations <cite path="|36|07|01|.01">.01</cite>—<cite path="|36|07|01|.03">.03</cite> adopted as an emergency provision effective August 26, 2013 (40:20 Md. R. 1650); adopted permanently effective December 12, 2013 (40:24 Md. R. 2019)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|36|07|01|.01">Regulation .01</cite> amended effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2018-08-13"><cite path="|36|07|01|.01|B.">Regulation .01B</cite> amended effective August 13, 2018 (45:16 Md. R. 776)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2017-01-02"><cite path="|36|07|01|.03">Regulation .03</cite> amended effective January 2, 2017 (43:26 Md. R. 1450)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2018-08-13"><cite path="|36|07|01|.03|A.">Regulation .03A</cite> amended effective August 13, 2018 (45:16 Md. R. 776)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|36|07|01|.03|D.">Regulation .03D</cite> amended effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
   </annotations>
 </container>

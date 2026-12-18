@@ -149,7 +149,7 @@
         <text>Practice Social Work.</text>
         <para>
           <num>(a)</num>
-          <text>“Practice social work” has the meaning stated in <cite doc="Md. Code" path="gho|19-101">Health Occupations Article, §19-101(m), Annotated Code of Maryland</cite>;</text>
+          <text>“Practice social work” has the meaning stated in <cite doc="Md. Code" path="gho|19-101">Health Occupations Article, §19-101(n), Annotated Code of Maryland</cite>;</text>
         </para>
         <para>
           <num>(b)</num>
@@ -193,7 +193,9 @@
         <text>“Supervision” means a formalized professional relationship between a supervisor and supervisee in which the supervisor directs, monitors, and evaluates the supervisee's social work practice while promoting development of the supervisee's knowledge, skills, and abilities to provide social work services in an ethical and competent manner.</text>
       </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-03" doc="Editor Action 2026-12-03" eff="2026-12-03" path="" target-path="10|42|01|.02" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>

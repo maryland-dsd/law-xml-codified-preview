@@ -492,7 +492,7 @@
     </para>
     <para>
       <num>D.</num>
-      <text>A manufacturer and/or operator shall equip an instant bingo machine with a maintenance log for use in documenting each time a:</text>
+      <text>A manufacturer or operator, or both shall equip an instant bingo machine with a maintenance log for use in documenting each time a:</text>
       <para>
         <num>(1)</num>
         <text>Instant bingo machine is entered; or</text>
@@ -554,8 +554,29 @@
         <text>Retained by a facility operator for a minimum of two years from the date of the last entry unless a request for destruction is submitted in writing and approved in writing by the Commission.</text>
       </para>
     </para>
+    <para>
+      <num>F.</num>
+      <text>Player Election to Print a Ticket.</text>
+      <para>
+        <num>(1)</num>
+        <text>A manufacturer or operator, or both, may configure an instant bingo machine to allow a player to elect whether to print a ticket.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>If an instant bingo machine is configured to allow a player to elect a printed ticket, the machine shall:</text>
+        <para>
+          <num>(a)</num>
+          <text>Conspicuously display a mechanism by which a player may make the election; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Print the ticket.</text>
+        </para>
+      </para>
+    </para>
     <annotations>
       <annotation app="2026-05-25" doc="Maryland Register, Volume 53, Issue 10" eff="2026-05-25" path="regulations|final|25-289-F" target-path="36|07|06|.08" type="History" display="false"/>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-174-F" target-path="36|07|06|.08" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -763,6 +784,8 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container">Effective date:</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2013-12-12">Regulations <cite path="|36|07|06|.01">.01</cite>—<cite path="|36|07|06|.10">.10</cite> adopted as an emergency provision effective August 26, 2013 (40:20 Md. R. 1650); adopted permanently effective December 12, 2013 (40:24 Md. R. 2019)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-05-25"><cite path="|36|07|06|.08|A.">Regulation .08A</cite> amended effective May 25, 2026 (53:10 Md. R. 459)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|36|07|06|.08|D.">Regulation .08D</cite> amended effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|36|07|06|.08|F.">Regulation .08F</cite> adopted effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
     <annotation app="2026-05-25" doc="Maryland Register, Volume 53, Issue 10" eff="2026-05-25" path="regulations|final|25-289-F" target-path="36|07|06|annos" type="History" display="false"/>
   </annotations>
 </container>

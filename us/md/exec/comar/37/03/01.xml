@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='utf-8'?>
+<container xmlns="https://open.law/schemas/library" xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:codified="https://open.law/schemas/codified" xmlns:codify="https://open.law/schemas/codify" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <prefix>Chapter</prefix>
+  <num>01</num>
+  <heading>General Program Requirements</heading>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.01</num>
+    <heading>Purpose.</heading>
+    <text>The purpose of the Maryland Assistive Technology Program is to provide services and programs that increase Statewide access to assistive technology for individuals with disabilities in Maryland.</text>
+    <annotations>
+      <annotation app="2026-11-23" doc="Maryland Register, Volume 53, Issue 23" eff="2026-11-23" path="regulations|final|26-086-F" target-path="" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03|01" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.02</num>
+    <heading>Definitions.</heading>
+    <para>
+      <num>A.</num>
+      <text>In this chapter, the following terms have the meanings indicated.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Terms Defined.</text>
+      <para>
+        <num>(1)</num>
+        <text>“Assistive technology” means technology designed to be utilized in an assistive technology device or assistive technology service.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>“Assistive technology device” has the meaning stated in <cite doc="Md. Code" path="ghu|7-1401">Human Services Article, §7-1401, Annotated Code of Maryland</cite>.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>“Assistive technology lending libraries” refers to a building, room, or portion of a room containing assistive technology that is available for eligible individuals or entities to utilize on-site or borrow to utilize off-site for a limited period of time.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>“Assistive technology service” has the meaning stated in <cite doc="Md. Code" path="ghu|7-1401">Human Services Article, §7-1401, Annotated Code of Maryland</cite>.</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>“Disability” has the meaning stated in <cite doc="Md. Code" path="ghu|7-101">Human Services Article, §7-101, Annotated Code of Maryland</cite>.</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>“Program” means the Maryland Assistive Technology Program.</text>
+      </para>
+      <para>
+        <num>(7)</num>
+        <text>“Underrepresented population” has the meaning stated in 29 U.S.C. §3002.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-11-23" doc="Maryland Register, Volume 53, Issue 23" eff="2026-11-23" path="regulations|final|26-086-F" target-path="" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03|01" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.03</num>
+    <heading>Program Services.</heading>
+    <para>
+      <num>A.</num>
+      <text>General Provision of Services.</text>
+      <para>
+        <num>(1)</num>
+        <text>As resources allow, the Program shall make available one or more of the services described in this section.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The Program shall provide, or make provision for, all services required by 29 U.S.C. §§3001—3003 for which it receives federal funding.</text>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Description of Core Services. As deemed appropriate by the Program, the following core services may be made available to the individuals and entities specified in <cite path="|37|03|01|.04|A.">Regulation .04A of this chapter</cite>:</text>
+      <para>
+        <num>(1)</num>
+        <text>Alternative financing services, which increase access to funding for assistive technology devices and assistive technology services, including through the provision of oversight for the Assistive Technology Guaranteed Loan Program described under <cite doc="Md. Code" path="ghu">Human Services Article, Title 7, Subtitle 6, Annotated Code of Maryland</cite>;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Comprehensive information, training, and technical assistance services, which provide, to the extent practicable, comprehensive information about assistive technology devices and services, including information about assistive technology policies, venders, providers, and repair services;</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Device demonstrations, which demonstrate a variety of assistive technology devices and assistive technology services;</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Device loan programs and assistive technology lending libraries, which provide short-term loans of assistive technology devices; or</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>Device reutilization services, which provide for the exchange, repair, recycling, or other reutilization of assistive technology devices, and which may include redistribution through device sales, loans, rentals, or donations.</text>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>Customized Services. As deemed appropriate by the Program, and as resources allow, the following customized services may be made available to the individuals or entities specified in <cite path="|37|03|01|.04|B.">Regulation .04B of this chapter</cite>:</text>
+      <para>
+        <num>(1)</num>
+        <text>Assistive technology assessment services, which are comprehensive, individualized clinical evaluations resulting in recommendations for specific assistive technology that will assist the evaluated individual in achieving an identified task or goal;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Digital accessibility services, which include consultation, training, or technical assistance to support the creation, implementation, maintenance, or remediation of accessible digital services and media such as websites, documents, or online applications; or</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Customized training services, which are intensive assistive technology trainings developed on demand, at the request of a specific customer request, and are tailored to meet the specific assistive technology-related educational needs for that customer.</text>
+      </para>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>The Program may develop additional programs or services as appropriate to address the needs of individuals with disabilities, including underrepresented populations, who live or reside in Maryland.</text>
+    </para>
+    <annotations>
+      <annotation app="2026-11-23" doc="Maryland Register, Volume 53, Issue 23" eff="2026-11-23" path="regulations|final|26-086-F" target-path="" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03|01" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.04</num>
+    <heading>Availability of Services.</heading>
+    <para>
+      <num>A.</num>
+      <text>Core Service Eligibility. The following individuals and entities are eligible for the core services described in <cite path="|37|03|01|.03|B.">Regulation .03B of this chapter</cite>:</text>
+      <para>
+        <num>(1)</num>
+        <text>Individuals with disabilities, including those in underrepresented populations, who live or reside in Maryland;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Individuals who would benefit from assistive technology but experience barriers to accessing assistive technology services, including older adults, individuals with chronic or acute illnesses, and individuals with undiagnosed disabilities;</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Family members, guardians, advocates, or authorized representatives of individuals described in §§A(1) and (2) of this regulation; and</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Individuals and entities who are supporting individuals described in §A(1) or (2) of this regulation and are:</text>
+        <para>
+          <num>(a)</num>
+          <text>Individuals who work for public or private entities that have contact with, or provide services to, individuals with disabilities, such as centers for independent living described in 29 U.S.C. §§796f—796f-6, insurers, or managed care providers;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Educators and related services personnel at all age levels, including early intervention services, elementary schools, secondary schools, community colleges, and vocational and other institutions of higher education;</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Technology experts, including web designers and procurement officials;</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>Health, allied health, and rehabilitation professionals, hospital employees and discharge planners;</text>
+        </para>
+        <para>
+          <num>(e)</num>
+          <text>Private and public sector employers and providers of employment and training services;</text>
+        </para>
+        <para>
+          <num>(f)</num>
+          <text>Entities that manufacture or sell assistive technology devices; or</text>
+        </para>
+        <para>
+          <num>(g)</num>
+          <text>Entities that carry out community programs designed to develop essential community services in rural and urban areas; and</text>
+        </para>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>Other appropriate individuals and entities, as determined by the Program.</text>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Eligibility for Customized Services.</text>
+      <para>
+        <num>(1)</num>
+        <text>Assistive technology assessments, as described in <cite path="|37|03|01|.03|C.|(1)">Regulation .03C(1) of this chapter</cite>, are available to individuals described in §§A(1) and (2) of this regulation.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Digital accessibility services, as described in <cite path="|37|03|01|.03|C.|(2)">Regulation .03C(2) of this chapter</cite>, are available to individuals and entities described in §§A(4) and (5) of this regulation.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Customized trainings, as described in <cite path="|37|03|01|.03|C.|(3)">Regulation .03C(3) of this chapter</cite>, are available to individuals and entities described in §§A(4) and (5) of this regulation.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-11-23" doc="Maryland Register, Volume 53, Issue 23" eff="2026-11-23" path="regulations|final|26-086-F" target-path="" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03|01" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.05</num>
+    <heading>Limitations on Services.</heading>
+    <text>Program staff may not provide in-person, on-site services in private residences.</text>
+    <annotations>
+      <annotation app="2026-11-23" doc="Maryland Register, Volume 53, Issue 23" eff="2026-11-23" path="regulations|final|26-086-F" target-path="" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03|01" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section cache:ref-path="37|03|01|.06">
+    <prefix>Regulation</prefix>
+    <num>.06</num>
+    <heading>Fees for Services.</heading>
+    <para>
+      <num>A.</num>
+      <text>Fees for Services. Except as noted in <cite path="37|03|01|.06|B.">§B of this regulation</cite>, the Program may charge reasonable fees for services.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Restrictions on Service Fees.</text>
+      <para>
+        <num>(1)</num>
+        <text>The Program may not charge individuals for services where the personnel and operational costs of the service are fully subsidized by another funding source outside of the Department, such as an allocation, grant, or contract with another public or private entity.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The Program may not charge government units within the State of Maryland for the provision of services that are:</text>
+        <para>
+          <num>(a)</num>
+          <text>Substantially similar to services provided by the Department of Information Technology; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Not subject to a fee by the Department of Information Technology.</text>
+        </para>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>Insurance Claims.</text>
+      <para>
+        <num>(1)</num>
+        <text>The Program may not file insurance claims on behalf of an individual for a service that may be covered by the individual’s private health insurance.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The Program shall provide individuals with documentation of the assistive technology assessment that individuals may submit to their private insurers for the purpose of filing a claim for reimbursement from the individual’s insurer.</text>
+      </para>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>Notice of Fees.</text>
+      <para>
+        <num>(1)</num>
+        <text>The Program shall make available on its website and through other modalities, as necessary, a fee schedule for all services for which it charges fees, including items such as cancellations and damaged devices.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The Program shall provide individuals and entities seeking services with a notice of service fees and the policy for fees prior to the provision of the service.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-11-23" doc="Maryland Register, Volume 53, Issue 23" eff="2026-11-23" path="regulations|final|26-086-F" target-path="" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03|01" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.07</num>
+    <heading>Purchase and Disposal of Assistive Technology Devices.</heading>
+    <para>
+      <num>A.</num>
+      <text>Ownership of Devices. Unless otherwise agreed through grant or contract, the Program retains ownership of assistive technology it purchases for its assistive technology lending libraries.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Disposal of Devices. Assistive technology determined by the Program to have reached the end of life may, at the discretion of the Program, be donated directly to individuals if the assistive technology meets the following conditions:</text>
+      <para>
+        <num>(1)</num>
+        <text>The assistive technology was purchased for use in one or more of the Program’s assistive technology lending libraries;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The Program has determined it is suitable for donation to individuals for personal use through the device reutilization services described in <cite path="|37|03|01|.03|B.|(5)">Regulation .03B(5) of this chapter</cite>; and</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>The assistive technology meets any other criteria required by the Department of General Services as part of the delegation of disposal authority under <cite doc="Md. Code" path="gsf|4-504">State Finance and Procurement Article, §4-504(e), Annotated Code of Maryland</cite>.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-11-23" doc="Maryland Register, Volume 53, Issue 23" eff="2026-11-23" path="regulations|final|26-086-F" target-path="" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03|01" type="History" display="false"/>
+    </annotations>
+  </section>
+  <annotations>
+    <annotation managed="false" type="Authority" dest="container"><cite doc="Md. Code" path="ghu|7-1405">Human Services Article, §7-1405, </cite>Annotated Code of Maryland</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10">Effective date: December 10, 2026 (53:24 Md. R. 1208)</annotation>
+  </annotations>
+  <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03|01" type="History" display="false"/>
+</container>

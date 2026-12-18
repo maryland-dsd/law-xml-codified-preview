@@ -1216,8 +1216,8 @@
       <text>Adjudicatory Proceedings. When an employee has been subpoenaed or summoned to appear in court in connection with a civil or criminal case, to appear in an administrative proceeding before an administrative body, called for jury duty, or for a deposition, and is not a party to the action being heard or a paid witness, the employee is entitled to leave with pay.</text>
     </para>
     <annotations>
-      <annotation managed="false" type="Emergency Action">53:20 26-115-E (Regulation .11 EMERGENCY ACTION IN EFFECT 9/4/2026 — 3/3/2027</annotation>
       <annotation app="2026-09-04" doc="Maryland Register, Volume 53, Issue 20" eff="2026-10-12" path="regulations|emergency|26-115-E" target-path="11|02|03|.11" type="History" display="false" exp="2027-03-03"/>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-115-E-F" target-path="11|02|03|.11" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -2052,8 +2052,8 @@
       </para>
     </para>
     <annotations>
-      <annotation managed="false" type="Emergency Action">53:20 26-115-E (Regulations <cite path="|11|02|03|.19">.19</cite>— <cite path="|11|02|03|.21">.21</cite>) EMERGENCY ACTION IN EFFECT 9/4/2026 — 3/3/2027</annotation>
       <annotation app="2026-09-04" doc="Maryland Register, Volume 53, Issue 20" eff="2026-10-12" path="regulations|emergency|26-115-E" target-path="11|02|03|.19" type="History" display="false" exp="2027-03-03"/>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-115-E-F" target-path="11|02|03|.19" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -2134,6 +2134,7 @@
     </para>
     <annotations>
       <annotation app="2026-09-04" doc="Maryland Register, Volume 53, Issue 20" eff="2026-10-12" path="regulations|emergency|26-115-E" target-path="11|02|03|.20" type="History" display="false" exp="2027-03-03"/>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-115-E-F" target-path="11|02|03|.20" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -2218,6 +2219,7 @@
     </para>
     <annotations>
       <annotation app="2026-09-04" doc="Maryland Register, Volume 53, Issue 20" eff="2026-10-12" path="regulations|emergency|26-115-E" target-path="11|02|03|.21" type="History" display="false" exp="2027-03-03"/>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-115-E-F" target-path="11|02|03|.21" type="History" display="false"/>
     </annotations>
   </section>
   <annotations>
@@ -2245,13 +2247,14 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-03-03"><cite path="|11|02|03|.10">Regulation .10</cite> recodified to Regulation .11 effective March 3, 2025 (52:4 Md. R. 219)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2019-02-11"><cite path="|11|02|03|.10|A.">Regulation .10A</cite> amended effective February 11, 2019 (46:3 Md. R. 107)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2019-02-11"><cite path="|11|02|03|.10|D.">Regulation .10D</cite> adopted effective February 11, 2019 (46:3 Md. R. 107)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|11|02|03|.11|A.">Regulation .11A</cite>, D amended as an emergency provision effective September 4, 2026 (53:20 Md. R. 993); amended permanently effective December 21, 2026 (53:25 Md. R. 1197)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1996-12-30"><cite path="|11|02|03|.12|D.">Regulation .12D</cite> amended effective September 12, 1994 (21:18 Md. R. 1509); December 30, 1996 (23:26 Md. R. 1860)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2010-05-03"><cite path="|11|02|03|.15">Regulation .15</cite> amended effective December 30, 1996 (23:26 Md. R. 1860); May 3, 2010 (37:9 Md. R. 673)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2010-05-03"><cite path="|11|02|03|.16">Regulation .16</cite> amended effective May 3, 2010 (37:9 Md. R. 673)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1994-09-12"><cite path="|11|02|03|.17">Regulation .17</cite> adopted effective September 12, 1994 (21:18 Md. R. 1509)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2009-04-06"><cite path="|11|02|03|.18">Regulation .18</cite> adopted effective April 6, 2009 (36:7 Md. R. 525)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-09-04"><cite path="|11|02|03|.19">Regulation .19</cite> adopted as an emergency provision effective September 4, 2026 (53:20 Md. R. 993)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-09-04">Regulations .19, .20 recodified as an emergency to be Regulations .20, .21 effective September 4, 2026 (53:20 Md. R. 993)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|11|02|03|.19">Regulation .19</cite> adopted as an emergency provision effective September 4, 2026 (53:20 Md. R. 993); amended permanently effective December 21, 2026 (53:25 Md. R. 1261)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21">Regulations .19, .20 recodified as an emergency provision to be Regulations .20, .21 effective September 4, 2026 (53:20 Md. R. 993); amended permanently effective December 21, 2026 (53:25 Md. R. 1261)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-03-03"><cite path="|11|02|03|.20">Regulation .20</cite> adopted effective March 3, 2025 (52:4 Md. R 219)</annotation>
   </annotations>
 </container>

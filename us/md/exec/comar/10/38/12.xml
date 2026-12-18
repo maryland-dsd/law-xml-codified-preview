@@ -7,8 +7,10 @@
     <prefix>Regulation</prefix>
     <num>.01</num>
     <heading>Scope.</heading>
-    <text>This chapter establishes standards for the provision of dry needling as an intervention performed by physical therapists.</text>
-    <annotations/>
+    <text>This chapter establishes standards for the provision of dry needling as an intervention performed by physical therapists and physical therapist assistants.</text>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-064-F" target-path="10|38|12|.01" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -23,18 +25,62 @@
       <text>Terms Defined.</text>
       <para>
         <num>(1)</num>
-        <text>“Board” means the State Board of Physical Therapy Examiners.</text>
-      </para>
-      <para>
-        <num>(2)</num>
-        <text>“Dry needling” means a physical therapy intervention, also known as intramuscular manual therapy, that:</text>
+        <text>“APTA” means the American Physical Therapy Association and its:</text>
         <para>
           <num>(a)</num>
-          <text>Involves the insertion of one or more solid needles, a mechanical device, into the muscle and related tissues to affect change in muscle and related tissues;</text>
+          <text>Academies;</text>
         </para>
         <para>
           <num>(b)</num>
-          <text>Requires ongoing evaluation, assessment, and re-evaluation of the impairments;</text>
+          <text>Sections; and</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>State chapters.</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>“Board” means the State Board of Physical Therapy Examiners.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>“CAPTE” means the Commission on Accreditation in Physical Therapy Education.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>“Continuing education (CE)” means learning experiences that:</text>
+        <para>
+          <num>(a)</num>
+          <text>Include a licensee’s direct participation; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Are designed to enhance the professional practice of physical therapy and limited physical therapy.</text>
+        </para>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>Continuing Education (CE) Hour.</text>
+        <para>
+          <num>(a)</num>
+          <text>“CE hour” means a period of 60 minutes in which the licensee is engaged in a learning activity.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>“CE hour” does not include any portion of continuing education devoted to registration, breaks, social networking, or meals.</text>
+        </para>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>“Dry needling” means a physical therapy intervention, also known as intramuscular manual therapy, that:</text>
+        <para>
+          <num>(a)</num>
+          <text>Involves the insertion of one or more solid needles, a mechanical device, into the muscle and related tissues to effect change in muscle and related tissues;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Requires ongoing assessment of the impairments;</text>
         </para>
         <para>
           <num>(c)</num>
@@ -49,12 +95,31 @@
           </para>
           <para>
             <num>(ii)</num>
-            <text>Any purpose outside the scope of physical therapy.</text>
+            <text>Any purpose outside the scope of practice of physical therapy or limited physical therapy.</text>
           </para>
         </para>
       </para>
+      <para>
+        <num>(7)</num>
+        <text>“FSBPT” means the Federation of State Boards of Physical Therapy.</text>
+      </para>
+      <para>
+        <num>(8)</num>
+        <text>“Provider” means an individual or group who designs and develops CE activities.</text>
+      </para>
+      <para>
+        <num>(9)</num>
+        <text>“Provisional registration” means a temporary registration to perform dry needling issued to a physical therapist or a physical therapist assistant completing the education and training necessary for a registration to perform dry needling in the State.</text>
+      </para>
+      <para>
+        <num>(10)</num>
+        <text>“Registrant” means a physical therapist or a physical therapist assistant registered with the Board to perform dry needling in the State.</text>
+        <text>.</text>
+      </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-064-F" target-path="10|38|12|.02" type="History" display="false"/>
+    </annotations>
   </section>
   <section cache:ref-path="10|38|12|.03">
     <prefix>Regulation</prefix>
@@ -62,10 +127,10 @@
     <heading>Minimum Education and Training Necessary to Perform Dry Needling.</heading>
     <para>
       <num>A.</num>
-      <text>In order to perform dry needling, a physical therapist shall have at least 80 total hours of instruction, which includes:</text>
+      <text>In order to perform dry needling, a physical therapist or a physical therapist assistant shall have at least 80 total hours of instruction, which includes:</text>
       <para>
         <num>(1)</num>
-        <text>A total of at least 40 hours of instruction in the following dry needling-specific course content areas:</text>
+        <text>At least 40 hours of instruction, of which a minimum of 10 hours shall be provided through in-person instruction, in the following dry needling-specific course content areas:</text>
         <para>
           <num>(a)</num>
           <text>Theory and application of dry needling;</text>
@@ -93,7 +158,7 @@
       </para>
       <para>
         <num>(2)</num>
-        <text>At least 40 hours of practical, hands-on instruction in the application and technique of dry needling, under the supervision of a licensed health care practitioner competent in dry needling procedures who has:</text>
+        <text>At least 40 hours of in-person, hands-on instruction in the application and technique of dry needling, instructed by a licensed health care practitioner competent in dry needling procedures who has:</text>
         <para>
           <num>(a)</num>
           <text>Completed the requisite course work under <cite path="10|38|12|.03|A.|(1)">§A(1) of this regulation</cite>; and</text>
@@ -106,61 +171,77 @@
     </para>
     <para>
       <num>B.</num>
-      <text>The instruction required under <cite path="10|38|12|.03|A.|(1)">§A(1) of this regulation</cite> shall be provided by a continuing education course sponsored by the:</text>
+      <text>The instruction required under <cite path="10|38|12|.03|A.|(1)">§A(1) of this regulation</cite> shall be:</text>
       <para>
         <num>(1)</num>
-        <text>American Physical Therapy Association;</text>
+        <text>Provided by a continuing education course sponsored by the:</text>
+        <para>
+          <num>(a)</num>
+          <text>APTA;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>FSBPT;</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>The United States Uniformed Services; or</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>A CAPTE-accredited education program curriculum; or</text>
+        </para>
       </para>
       <para>
         <num>(2)</num>
-        <text>The APTA of Maryland; or</text>
-      </para>
-      <para>
-        <num>(3)</num>
-        <text>The Federation of State Boards of Physical Therapy.</text>
+        <text>Provided by a continuing education course approved by the Board.</text>
       </para>
     </para>
     <para>
       <num>C.</num>
-      <text>A continuing education course taken before June 19, 2018 shall qualify for instruction if the same course, in substantially similar form, is later sponsored by the American Physical Therapy Association, the APTA of Maryland, or the Federation of State Boards of Physical Therapy.</text>
+      <text>A continuing education course taken before June 19, 2018 shall qualify for instruction if the same course, in substantially similar form, is later:</text>
+      <para>
+        <num>(1)</num>
+        <text>Provided by a continuing education course sponsored by:</text>
+        <para>
+          <num>(a)</num>
+          <text>APTA;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>FSBPT; or</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>The United States Uniformed Services; or</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Provided by a continuing education course approved by the Board.</text>
+      </para>
     </para>
     <para>
       <num>D.</num>
-      <text>All instruction required under this regulation shall include an assessment of competency.</text>
+      <text>All instruction required under this regulation shall include an assessment of competency to perform dry needling that is completed by the instructor.</text>
     </para>
     <para>
       <num>E.</num>
-      <text>The instruction required under <cite path="10|38|12|.03|A.|(1)">§A(1) of this regulation</cite> shall be offered:</text>
-      <para>
-        <num>(1)</num>
-        <text>In person at a face-to-face session; or</text>
-      </para>
-      <para>
-        <num>(2)</num>
-        <text>In real time through electronic means that allow for simultaneous interaction between the instructor and the participants.</text>
-      </para>
+      <text>A physical therapist assistant shall be licensed to practice limited physical therapy for at least 2 years before being eligible to take the education and training necessary to register to perform dry needling in the State.</text>
     </para>
     <para>
       <num>F.</num>
-      <text>A physical therapist may not fulfill any portion of the practical, hands-on instruction required under <cite path="10|38|12|.03|A.|(2)">§A(2) of this regulation</cite> with online or distance learning.</text>
-    </para>
-    <para>
-      <num>G.</num>
-      <text>A physical therapist shall have practiced physical therapy for at least 2 years before performing dry needling in the State.</text>
-    </para>
-    <para>
-      <num>H.</num>
       <text>Registration.</text>
       <para>
         <num>(1)</num>
-        <text>A physical therapist shall be registered with the Board as having the appropriate education and training required by this regulation before the physical therapist may practice dry needling.</text>
+        <text>A physical therapist or a physical therapist assistant shall be registered with the Board before the physical therapist or the physical therapist assistant may perform dry needling.</text>
       </para>
       <para>
         <num>(2)</num>
-        <text>In order to be registered to practice dry needling, a physical therapist shall:</text>
+        <text>In order to be registered to perform dry needling, a physical therapist or a physical therapist assistant shall:</text>
         <para>
           <num>(a)</num>
-          <text>Submit a completed application on a form supplied by the Board; and</text>
+          <text>Submit a completed application on a form approved by the Board; and</text>
         </para>
         <para>
           <num>(b)</num>
@@ -169,14 +250,44 @@
       </para>
     </para>
     <para>
-      <num>I.</num>
-      <text>A physical therapist who practices dry needling without the education and training required by this regulation shall be subject to discipline pursuant to <cite path="10.38.10.04|A.|(4)">COMAR 10.38.10.04A(4)</cite>.</text>
+      <num>G.</num>
+      <text>Provisional Registration.</text>
+      <para>
+        <num>(1)</num>
+        <text>The Board may issue a provisional registration to perform dry needling to a physical therapist or a physical therapist assistant who has completed at least 10 hours of in-person instruction required under <cite path="10|38|12|.03|A.|(1)">§A(1) of this regulation</cite> and 10 hours of in-person, hands-on instruction required under <cite path="10|38|12|.03|A.|(2)">§A(2) of this regulation</cite>, provided that the physical therapist or physical therapist assistant:</text>
+        <para>
+          <num>(a)</num>
+          <text>Completes the remaining 60 hours of instruction required under <cite path="10|38|12|.03|A.">§A of this regulation</cite> within 2 years of issuance of the provisional registration; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Limits practice under the provisional registration to their dry needling competencies that have been obtained at any given time.</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>A provisional registration automatically lapses if the registrant does not complete the remaining 60 hours of instruction required under <cite path="10|38|12|.03|A.">§A of this regulation</cite> within 2 years of issuance of the provisional registration.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>An applicant for a provisional registration to perform dry needling shall:</text>
+        <para>
+          <num>(a)</num>
+          <text>Submit a completed application on a form approved by the Board; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Pay a registration fee as established by <cite path="|10.38.07">COMAR 10.38.07</cite>.</text>
+        </para>
+      </para>
     </para>
     <para>
-      <num>J.</num>
-      <text>This regulation shall take effect October 1, 2018.</text>
+      <num>H.</num>
+      <text>A physical therapist or a physical therapist assistant who performs dry needling without the education and training required by this regulation or who does not register with the Board shall be subject to discipline pursuant to <cite path="10.38.10.04|A.|(4)">COMAR 10.38.10.04A(4)</cite>.</text>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-064-F" target-path="10|38|12|.03" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -184,37 +295,109 @@
     <heading>Standards of Practice in Performing Dry Needling.</heading>
     <para>
       <num>A.</num>
-      <text>A physical therapist shall:</text>
+      <text>A registrant shall:</text>
       <para>
         <num>(1)</num>
         <text>Fully explain dry needling to the patient in advance of treatment; and</text>
       </para>
       <para>
         <num>(2)</num>
-        <text>Obtain written informed consent specific to dry needling that shall be included in the patient’s medical record.</text>
+        <text>Obtain documented informed consent, as defined in Health-General Article, §19-713.6(a), Annotated Code of Maryland, specific to dry needling.</text>
       </para>
     </para>
     <para>
       <num>B.</num>
-      <text>A physical therapist shall perform dry needling in a manner consistent with standards set forth in the Maryland Occupational Safety and Health Act, <cite doc="Md. Code" path="gle">Labor and Employment Article, Title 5, Annotated Code of Maryland</cite>.</text>
+      <text>A registrant shall perform dry needling in a manner consistent with standards set forth in the Maryland Occupational Safety and Health Act, <cite doc="Md. Code" path="gle">Labor and Employment Article, Title 5, Annotated Code of Maryland</cite>.</text>
     </para>
     <para>
       <num>C.</num>
-      <text>A physical therapist shall document the provision of dry needling services in accordance with the documentation requirements of <cite path="10.38.03.02">COMAR 10.38.03.02</cite>-1.</text>
+      <text>A registrant shall document the provision of dry needling services in accordance with the documentation requirements of <cite path="10.38.03.02-1">COMAR 10.38.03.02-1</cite>.</text>
     </para>
     <para>
       <num>D.</num>
-      <text>A physical therapist who practices dry needling in a manner inconsistent with the standards of practice enumerated in this regulation shall be subject to discipline pursuant to <cite path="10.38.10.04|A.|(14)">COMAR 10.38.10.04A(14)</cite>.</text>
+      <text>A registrant who performs dry needling in a manner inconsistent with the standards of practice enumerated in this regulation shall be subject to discipline pursuant to <cite path="10.38.10.04|A.|(14)">COMAR 10.38.10.04A(14)</cite>.</text>
     </para>
     <para>
       <num>E.</num>
-      <text>Dry needling is not within the scope of practice of limited physical therapy and shall only be performed by a licensed physical therapist.</text>
+      <text>A registrant shall:</text>
+      <para>
+        <num>(1)</num>
+        <text>Exercise sound professional judgment in the performance of dry needling; and</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Work within their competency.</text>
+      </para>
     </para>
-    <annotations/>
+    <para>
+      <num>F.</num>
+      <text>A physical therapist assistant who is registered to perform dry needling may only perform dry needling under the ongoing supervision as defined in <cite path="10.38.01.01|B.|(12)">COMAR 10.38.01.01B(12)</cite> of a physical therapist who is also registered to perform dry needling.</text>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-064-F" target-path="10|38|12|.04" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.05</num>
+    <heading>Dry Needling Continuing Education Course Approval.</heading>
+    <text>To obtain approval for a dry needling continuing education course, a provider shall:</text>
+    <para>
+      <num>A.</num>
+      <text>Submit the following information to the Board 6 weeks before the course commencement date:</text>
+      <para>
+        <num>(1)</num>
+        <text>An application on a Board-approved application form, accompanied by any required fee set forth in <cite path="|10.38.07">COMAR 10.38.07</cite>;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>An hour-by-hour agenda detailing the number of hours required under <cite path="|10|38|12|.03|A.">Regulation .03A of this chapter</cite>;</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>A course description;</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Learning outcomes or instructional objectives of the course;</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>Curriculum vitae for each instructor describing the instructor’s competence in the subject matter;</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>If the continuing education is part of the in-person, hands-on instruction required pursuant to <cite path="|10|38|12|.03|A.|(2)">Regulation .03A(2) of this chapter</cite>, proof of the instructor being a licensed health care practitioner competent in dry needling procedures who has:</text>
+        <para>
+          <num>(a)</num>
+          <text>Completed the requisite coursework under <cite path="|10|38|12|.03|A.">Regulation .03A of this chapter</cite>; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Performed dry needling for at least 5 years; and</text>
+        </para>
+      </para>
+      <para>
+        <num>(7)</num>
+        <text>If an instructor is not licensed by the Board or does not hold a Maryland compact privilege and plans to practice physical therapy in conjunction with the course, an application for a restricted license obtained from the Board; and</text>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Meet the requirements for continuing education course approval set forth under <cite path="10.38.08.04">COMAR 10.38.08.04</cite>.</text>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-064-F" target-path="10|38|12|.05" type="History" display="false"/>
+    </annotations>
   </section>
   <annotations>
     <annotation managed="false" type="Authority" dest="container"><cite doc="Md. Code" path="gho|13-101">Health Occupations Article, §13-101 </cite>and 13-206, Annotated Code of Maryland</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2017-06-19">Effective date: June 19, 2017 (44:12 Md. R. 588)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|10|38|12|.01">Regulation .01</cite> amended effective December 10, 2026 (53:24 Md. R. 1205)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|10|38|12|.02|B.">Regulation .02B</cite> amended effective December 10, 2026 (53:24 Md. R. 1205)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|10|38|12|.03">Regulation .03</cite> amended effective December 10, 2026 (53:24 Md. R. 1205)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2018-08-27"><cite path="|10|38|12|.03|J.">Regulation .03J</cite> amended effective August 27, 2018 (45:17 Md. R. 804)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|10|38|12|.04">Regulation .04</cite> amended effective December 10, 2026 (53:24 Md. R. 1205)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|10|38|12|.05">Regulation .05</cite> adopted effective December 10, 2026 (53:24 Md. R. 1205)</annotation>
   </annotations>
 </container>

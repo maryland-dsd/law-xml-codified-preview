@@ -696,6 +696,90 @@
     <text>The Secretary shall issue policies and guidelines in the area of performance planning, evaluation, and development consistent with the provisions of <cite doc="Md. Code" path="gsp">State Personnel and Pensions Article, Title 7, Subtitle 4, Annotated Code of Maryland</cite>.</text>
     <annotations/>
   </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.22</num>
+    <heading>Minimum Qualifications for Chief Financial Officer Positions.</heading>
+    <para>
+      <num>A.</num>
+      <text>In this regulation, the following terms have the meanings indicated.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Terms Defined.</text>
+      <para>
+        <num>(1)</num>
+        <text>“Chief financial officer” has the meaning stated in the <cite doc="Md. Code" path="gsp|2-206">State Personnel and Pensions Article, §2-206, Annotated Code of Maryland</cite>.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>“Executive-level stakeholder engagement” means regular and established dialogue or communication with senior leaders or executives who possess authority over strategic direction, capital allocations, statutory mandates, and organizational design.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>“Executive or highly responsible financial administrative capacity” means a role that involves planning, organizing, directing, and controlling one or more financial activities at a senior management or executive level.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>“Finance administration” means the execution of financial activities, including budgeting, accounting, financial reporting, procurement, grant management, fiscal policy establishment, auditing, financial compliance, enterprise financial system management, or other related financial activity.</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>“Organizational risk management” means the strategic identification, assessment, prioritization, mitigation, remediation, and monitoring of potential risks that could interfere with an organization’s goals, operations, or financial health.</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>“Progressively responsible experience” means experience that demonstrates growth or advancement in complexity, difficulty, or level of responsibility.</text>
+      </para>
+      <para>
+        <num>(7)</num>
+        <text>“Strategic planning” means the process used to define on organization’s short and long-term direction, set organizational priorities, establish measurable goals, and allocate resources efficiently.</text>
+      </para>
+      <para>
+        <num>(8)</num>
+        <text>“Technical competence” means the demonstrated capacity to effectively apply specialized knowledge, skills, and abilities.</text>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>Qualifications. A chief financial officer shall have:</text>
+      <para>
+        <num>(1)</num>
+        <text>A minimum of 10 years of progressively responsible experience in finance administration, including at least 4 years in an executive or highly responsible financial administrative capacity involving:</text>
+        <para>
+          <num>(a)</num>
+          <text>Strategic planning;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Executive-level stakeholder engagement;</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Organizational risk management; and</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>Exerting technical competence in one or more financial activities; and</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Graduated from an accredited college or university with:</text>
+        <para>
+          <num>(a)</num>
+          <text>A bachelor’s degree in finance, accounting, business administration, public administration or related field; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>A bachelor’s degree in any field and a master’s degree in finance, accounting, business administration, public administration or a related field.</text>
+        </para>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-171-F" target-path="17|04|03|.22" type="History" display="false"/>
+    </annotations>
+  </section>
   <annotations>
     <annotation managed="false" type="Authority" dest="container"><cite doc="Md. Code" path="gsp|7-104">State Personnel and Pensions Article, §7-104 </cite>and Titles 4, 6, 11, and 13, Annotated Code of Maryland</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container">Effective date:</annotation>
@@ -704,5 +788,6 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2003-09-15" discontinuity="true"><cite path="|17|04|03|.17|F.">Regulation .17F</cite> amended effective September 15, 2003 (30:18 Md. R. 1260)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2009-12-28" discontinuity="true">Chapter revised effective December 28, 2009 (36:26 Md. R. 1998)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2018-08-13"><cite path="|17|04|03|.10|C.">Regulation .10C</cite> amended effective August 13, 2018 (45:16 Md. R. 775)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|17|04|03|.22">Regulation .22</cite> adopted effective December 10, 2026 (53:24 Md. R. 1207)</annotation>
   </annotations>
 </container>

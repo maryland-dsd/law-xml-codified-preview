@@ -1,0 +1,439 @@
+<?xml version='1.0' encoding='utf-8'?>
+<container xmlns="https://open.law/schemas/library" xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:codified="https://open.law/schemas/codified" xmlns:codify="https://open.law/schemas/codify" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <prefix>Chapter</prefix>
+  <num>18</num>
+  <heading>Eligible Internship and Registered Apprenticeship Programs</heading>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.01</num>
+    <heading>Definitions.</heading>
+    <para>
+      <num>A.</num>
+      <text>In this chapter, the following terms have the meanings indicated.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Terms Defined.</text>
+      <para>
+        <num>(1)</num>
+        <text>“Apprenticeable occupation” has the meaning stated in <cite path="09.12.43.04">COMAR 09.12.43.04</cite>.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Covered procurement.</text>
+        <para>
+          <num>(a)</num>
+          <text>“Covered procurement” means a procurement contract issued by a State agency that:</text>
+          <para>
+            <num>(i)</num>
+            <text>Has an estimated total dollar value of $1,000,000 or more;</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>Has a period of performance of at least 12 months in duration, including any potential renewal options; and</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>Is not a public work contract subject to <cite doc="Md. Code" path="gsf|17-202">State Finance and Procurement Article, §17-202, Annotated Code of Maryland</cite>.</text>
+          </para>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>“Covered procurement” does not include:</text>
+          <para>
+            <num>(i)</num>
+            <text>A procurement contract for the purchase of supplies, as defined in <cite path="21.01.02.01">COMAR 21.01.02.01(87)</cite>, except for associated services;</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>An emergency or expedited procurement issued in accordance with <cite path="|21.05.06">COMAR 21.05.06</cite>; or</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>A procurement contract issued in accordance with <cite path="|21.11.05">COMAR 21.11.05</cite> to Blind Industries and Services of Maryland, as defined in <cite path="21.11.05.01|B.|(1)">COMAR 21.11.05.01B(1)</cite> or Maryland Correctional Enterprises, as defined in <cite path="21.11.05.01|B.|(5)">COMAR 21.11.05.01B(5)</cite>.</text>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>“Department” means the Maryland Department of Labor.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>“Eligible internship program” means an internship program that requires a contractor or other entity to provide paid internships that meet the standards in <cite path="|21|11|18|.03|A.">Regulation .03A of this chapter</cite>.</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>“Registered apprenticeship program” has the meaning stated in <cite doc="Md. Code" path="gsf|14-801">State Finance and Procurement Article, §14-801, Annotated Code of Maryland</cite>.</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>“Secretary” means the Secretary of the Maryland Department of Labor.</text>
+      </para>
+      <para>
+        <num>(7)</num>
+        <text>“Violation” means a failure of a contractor to utilize interns from an eligible internship program or apprentices from a registered apprenticeship program as provided in the bid or proposal that resulted in the contract for the covered procurement.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-155-F" target-path="21|11|18" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section cache:ref-path="21|11|18|.02">
+    <prefix>Regulation</prefix>
+    <num>.02</num>
+    <heading>Scope.</heading>
+    <para>
+      <num>A.</num>
+      <text>Applicability.</text>
+      <para>
+        <num>(1)</num>
+        <text>A contractor awarded a covered procurement shall utilize an eligible internship program or a registered apprenticeship program, unless a waiver is issued in accordance with <cite path="|21|11|18|.06">Regulation .06 of this chapter</cite>.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>For an indefinite delivery, indefinite quantity contract or a master contract, as defined in <cite path="21.05.13.01">COMAR 21.05.13.01</cite>, the solicitation that establishes the contract shall state whether the requirements of this chapter apply at either:</text>
+        <para>
+          <num>(a)</num>
+          <text>The indefinite delivery, indefinite quantity contract or master contract level; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>The subsequent order or secondary competition level.</text>
+        </para>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Internship and Apprenticeship Performance Requirements.</text>
+      <para>
+        <num>(1)</num>
+        <text>A contractor awarded a covered procurement shall utilize an eligible internship program or a registered apprenticeship program, unless a waiver is issued in accordance with <cite path="|21|11|18|.06">Regulation .06 of this chapter</cite>.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Neither an intern in an eligible internship program nor an apprentice in a registered apprenticeship program is required to perform work exclusively on activities associated with the specific covered procurement.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Except as provided in <cite path="21|11|18|.02|B.|(4)">§B(4) of this regulation</cite>, a majority of hours for which each intern or apprentice is compensated each month shall be in support of the specific covered procurement.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>In a covered procurement for information technology services that results in a contract containing subsequent task orders or secondary competition, an intern or apprentice must perform the majority of the work on either the specific covered procurement contract or any associated task order or secondary competition, provided that the majority of the intern or apprentice’s work hours are spent on work related to information technology.</text>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>Procurement Officer’s Determination. The procurement officer is responsible for determining if a procurement meets the definition of “covered procurement” as defined in this chapter.</text>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>Integrity in Application of Requirements. A unit may not artificially divide or reduce a procurement contract to avoid adhering to the requirements of this chapter.</text>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-155-F" target-path="21|11|18" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.03</num>
+    <heading>Program Standards.</heading>
+    <para>
+      <num>A.</num>
+      <text>Internships. A contractor that utilizes an eligible internship program for a covered procurement under this chapter shall meet or exceed the following minimum standards:</text>
+      <para>
+        <num>(1)</num>
+        <text>General Program Requirements for Each Intern.</text>
+        <para>
+          <num>(a)</num>
+          <text>Work-Based Learning. The contractor shall clearly define learning objectives and goals aligned with the intern’s interests or field of study, with assignments and experiences that contribute to the development of skills and knowledge that are transferable to other employment settings.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Position Description. The contractor shall establish a position description for each intern with clear responsibilities, required and desired qualifications, and compensation details.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Documentation. The contractor shall provide each intern with an internship agreement or contract that outlines the terms and conditions of the internship.</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>Number of Hours. The contractor shall require each intern to complete a minimum of 120 hours in the program.</text>
+        </para>
+        <para>
+          <num>(e)</num>
+          <text>Internship Commitments.</text>
+          <para>
+            <num>(i)</num>
+            <text>The contractor shall define beginning and end dates of the internship, the location of where the work will be performed, as applicable, and any telework or remote work parameters.</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>The beginning and end dates of the internship may occur outside of the contract period of performance.</text>
+          </para>
+        </para>
+        <para>
+          <num>(f)</num>
+          <text>Supervision. The contractor shall assign a mentor with relevant expertise and educational or professional experience to directly supervise each intern, provide routine guidance and feedback, evaluate performance, and meet with the intern at least weekly. A mentor may supervise more than one intern.</text>
+        </para>
+        <para>
+          <num>(g)</num>
+          <text>Onboarding and Offboarding. The contractor shall conduct an orientation for each intern with training related to the contractor’s policies and procedures, as well as an exit interview with each intern.</text>
+        </para>
+        <para>
+          <num>(h)</num>
+          <text>Resources. The contractor shall equip each intern with the equipment, facilities, and other resources necessary for the intern to successfully perform their responsibilities.</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Compensation. The contractor shall:</text>
+        <para>
+          <num>(a)</num>
+          <text>Pay each intern at least minimum wage for the State of Maryland, unless a higher wage is required by other applicable federal law, State law, or regulation;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Pay an overtime wage of at least 1.5 times the usual hourly wage if an intern works more than 40 hours in a week to the extent required under <cite doc="Md. Code" path="gle|3-415">Labor and Employment Article, §3-415, Annotated Code of Maryland</cite>, and the Fair Labor Standards Act;</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Pay each intern through the issuance of a United States Internal Revenue Service Form W-2; and</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>Pay each intern at least twice per month to the extent required under <cite doc="Md. Code" path="gle|3-502">Labor and Employment Article, §3-502, Annotated Code of Maryland</cite>.</text>
+        </para>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Workplace Protections. In implementing the internship program, the contractor shall comply with all legal obligations as an employer, including, but not limited to, its obligations as an employer under:</text>
+        <para>
+          <num>(a)</num>
+          <text>Labor and Employment Article, Titles 3, 5, 8, and 9, Annotated Code of Maryland, as applicable; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>State Finance and Procurement Article, Titles 17 and 18, Annotated Code of Maryland, as applicable.</text>
+        </para>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Apprenticeships. A contractor that utilizes a registered apprenticeship program for a covered procurement under this chapter shall ensure that its registered apprenticeship program conforms to the standards set forth in <cite path="|09.12.43">COMAR 09.12.43</cite>.</text>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-155-F" target-path="21|11|18" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section cache:ref-path="21|11|18|.04">
+    <prefix>Regulation</prefix>
+    <num>.04</num>
+    <heading>Procedures.</heading>
+    <para>
+      <num>A.</num>
+      <text>General. For any covered procurement, the procurement officer shall either apply the requirements of this chapter or obtain a written waiver of all or part of these requirements in accordance with <cite path="|21|11|18|.06">Regulation .06 of this chapter</cite>.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Solicitation. When issuing a solicitation for a covered procurement:</text>
+      <para>
+        <num>(1)</num>
+        <text>The procurement officer shall include a statement in the solicitation that the procurement is a covered procurement under <cite path="|21.11.18">COMAR 21.11.18</cite>.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The procurement officer shall include a requirement in the solicitation for a bidder or offeror to demonstrate how they meet or exceed the minimum standards for the apprenticeship or internship program, including:</text>
+        <para>
+          <num>(a)</num>
+          <text>The number of interns or apprentices that will be utilized throughout the contract term, including potential renewal options;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>A description of the work to be performed by interns in an eligible internship program or apprentices in a registered apprenticeship program, including:</text>
+          <para>
+            <num>(i)</num>
+            <text>A detailed description of any work the interns or apprentices will perform directly on the covered procurement; and</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>A brief description of other activities the interns or apprentices may perform outside of the covered procurement;</text>
+          </para>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>The geographic location, including zip code(s), where each intern or apprentice will perform any work directly on the covered procurement; and</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>The duration of each internship or apprenticeship.</text>
+        </para>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>The procurement officer may include an economic benefits evaluation factor in a solicitation in accordance with <cite path="21.05.03.03|A.|(3)">COMAR 21.05.03.03A(3)</cite>.</text>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>Sole Source Procurements. For a sole source procurement that meets the definition of covered procurement:</text>
+      <para>
+        <num>(1)</num>
+        <text>The procurement officer shall require the offeror to provide written details about its eligible internship program or registered apprenticeship program, including the details in <cite path="21|11|18|.04|B.|(2)">§B(2) of this regulation</cite>.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The procurement officer may approve deviations from the program standards set forth in <cite path="|21|11|18|.03">Regulation .03 of this chapter</cite> only in accordance with the waiver provisions of <cite path="|21|11|18|.06">Regulation .06 of this chapter</cite>.</text>
+      </para>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>Contract Award. For a covered procurement, the procurement officer shall include the provision found in <cite path="21.07.01.33">COMAR 21.07.01.33</cite> in the contract.</text>
+    </para>
+    <para>
+      <num>E.</num>
+      <text>Post-Award Implementation. The procurement officer shall include in the contract for a covered procurement a requirement that a registered apprenticeship program or an eligible internship program must be registered or established within 60 days of the contract start date.</text>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-155-F" target-path="21|11|18" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.05</num>
+    <heading>Violations and Penalties.</heading>
+    <para>
+      <num>A.</num>
+      <text>Alleged Violations.</text>
+      <para>
+        <num>(1)</num>
+        <text>In the event the procurement officer has reason to believe or is notified that there may be a violation, the procurement officer shall promptly report such alleged violation to the Department.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The Department shall provide an opportunity for other sources, including any member of the public, to report an alleged violation.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>The Department shall share with the procurement officer any report of an alleged violation received from a source other than the procurement officer.</text>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Amount of Penalty. The Department shall establish and annually update a standardized schedule of civil penalties for violations, with a maximum civil penalty of $10,000 per contract.</text>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>Referral to Attorney General.</text>
+      <para>
+        <num>(1)</num>
+        <text>If the Department receives a report of an alleged violation, the Department shall promptly refer such report, and any other relevant supporting information in the Department’s possession, to the Office of the Attorney General.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The procurement officer shall furnish any available additional information relating to the covered procurement or alleged violation upon request of the Office of the Attorney General.</text>
+      </para>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>Civil Actions.</text>
+      <para>
+        <num>(1)</num>
+        <text>Upon receipt of a report of an alleged violation, the Office of the Attorney General shall investigate and determine whether to bring a civil action against a person or business for the alleged violation.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Civil actions shall proceed in accordance with <cite doc="Md. Code" path="gsf|14-805">State Finance and Procurement Article, §14-805, Annotated Code of Maryland</cite>.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>To the maximum extent possible, the Office of the Attorney General shall not release the identity of any complainant or complainants or any person or persons who furnish information relating to, or assist in, an investigation of an alleged violation, consistent with applicable law.</text>
+      </para>
+    </para>
+    <para>
+      <num>E.</num>
+      <text>Payment to State Apprenticeship Training Fund. Penalties shall be paid to the State Apprenticeship Training Fund established under <cite doc="Md. Code" path="gsf|17-602">State Finance and Procurement Article, §17-602, Annotated Code of Maryland</cite>, unless otherwise required by federal law.</text>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-155-F" target-path="21|11|18" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.06</num>
+    <heading>Waivers.</heading>
+    <para>
+      <num>A.</num>
+      <text>Waiver Approval Authority. The Secretary or designee may waive some or all of the requirements of this chapter for a procurement contract or a class of contracts.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Waiver Criteria. The Secretary or designee may issue a waiver due to any of the following factors:</text>
+      <para>
+        <num>(1)</num>
+        <text>A lack of apprenticeable occupations;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>A lack of suitable opportunities for internships;</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Non-availability of contractors with eligible internship programs or registered apprenticeship programs;</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>A need for an adjustment in a minimum requirement for a contractor’s internship or apprenticeship program due to industry limitations or considerations; or</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>A determination that the public interest is best served by a waiver.</text>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>Waiver Request.</text>
+      <para>
+        <num>(1)</num>
+        <text>A procurement officer may submit a request for a waiver to the Secretary or designee at any phase of the procurement process.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>When requesting a waiver, the procurement officer shall submit the following documentation in support of the request:</text>
+        <para>
+          <num>(a)</num>
+          <text>A description of the procurement, including details on any labor to be provided, the expected place of performance and period of performance, and anticipated contract cost;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>A detailed justification for the need for the waiver; and</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>If applicable, a statement of the efforts made to identify contractors with eligible internship programs or registered apprenticeship programs.</text>
+        </para>
+      </para>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>Waiver Documentation.</text>
+      <para>
+        <num>(1)</num>
+        <text>If approved, the Secretary or designee shall issue the waiver in writing.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The procurement officer shall save a copy of any approved waiver in the relevant procurement file.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-155-F" target-path="21|11|18" type="History" display="false"/>
+    </annotations>
+  </section>
+  <annotations>
+    <annotation managed="false" type="Authority" dest="container">State Finance and Procurement Article, §§<cite doc="Md. Code" path="gsf|14-801">14-801</cite>—<cite doc="Md. Code" path="gsf|14-805">14-805</cite>, Annotated Code of Maryland</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10">Effective date: December 10, 2026 (53:24 Md. R. 1207)</annotation>
+  </annotations>
+  <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-155-F" target-path="21|11|18" type="History" display="false"/>
+</container>

@@ -26,10 +26,14 @@
         </para>
         <para>
           <num>(b)</num>
-          <text>Salesperson — $112.50; and</text>
+          <text>Salesperson — $112.50;</text>
         </para>
         <para>
           <num>(c)</num>
+          <text>Solar contractor—$50; and</text>
+        </para>
+        <para>
+          <num>(d)</num>
           <text>Application processing fee — $22.50;</text>
         </para>
       </para>
@@ -38,11 +42,15 @@
         <text>License renewal fees:</text>
         <para>
           <num>(a)</num>
-          <text>Contractor — $281.25 for each place of business of the contractor; and</text>
+          <text>Contractor — $281.25 for each place of business of the contractor;</text>
         </para>
         <para>
           <num>(b)</num>
-          <text>Salesperson — $112.50;</text>
+          <text>Salesperson — $112.50; and</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Solar contractor—$25;</text>
         </para>
       </para>
       <para>
@@ -57,11 +65,15 @@
           <text>Renewal fees while license is in inactive status:</text>
           <para>
             <num>(i)</num>
-            <text>Contractor — $126.75; and</text>
+            <text>Contractor — $126.75;</text>
           </para>
           <para>
             <num>(ii)</num>
             <text>Salesperson — $42.25; and</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>Solar contractor—$10;</text>
           </para>
         </para>
         <para>
@@ -82,11 +94,13 @@
       <num>B.</num>
       <text>Examination Fee. An applicant for an examination or reexamination shall pay an examination or reexamination fee directly to the testing service chosen by the Commission to develop or administer the examination, as such fees are established by the testing service selected by the Commission.</text>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|25-312-F" target-path="09|08|07|.02" type="History" display="false"/>
+    </annotations>
   </section>
   <annotations>
-    <annotation managed="false" type="Authority" dest="container">Business Regulation Article, §§<cite doc="Md. Code" path="gbr|2-106">2-106</cite>.11, 2-106.12, 8-207, 8-209, 8-210, 8-213, 8-302, 8-303, 8-308, and 8-308.1, Annotated Code of Maryland</annotation>
+    <annotation managed="false" type="Authority" dest="container">Business Regulation Article, §§<cite doc="Md. Code" path="gbr|2-106">2-106</cite>.<cite doc="Md. Code" path="gbr|11">11</cite>, <cite doc="Md. Code" path="gbr|2-106">2-106</cite>.<cite doc="Md. Code" path="gbr|12">12</cite>, <cite doc="Md. Code" path="gbr|8-207">8-207</cite>, <cite doc="Md. Code" path="gbr|8-209">8-209</cite>, <cite doc="Md. Code" path="gbr|8-210">8-210</cite>, <cite doc="Md. Code" path="gbr|8-213">8-213</cite>, <cite doc="Md. Code" path="gbr|8-302">8-302</cite>, <cite doc="Md. Code" path="gbr|8-303">8-303</cite>, <cite doc="Md. Code" path="gbr|8-308">8-308</cite>, and <cite doc="Md. Code" path="gbr|8-308">8-308</cite>.1, Annotated Code of Maryland</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2019-02-11">Effective date: February 11, 2019 (46:3 Md. R. 106)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2024-05-27"><cite path="|09|08|07|.02|A.">Regulation .02A</cite> amended effective May 27, 2024 (51:10 Md. R. 524)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|09|08|07|.02|A.">Regulation .02A</cite> amended effective May 27, 2024 (51:10 Md. R. 524); December 10, 2026 (53:24 Md. R. 1204)</annotation>
   </annotations>
 </container>

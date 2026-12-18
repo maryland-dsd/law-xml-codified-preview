@@ -20,7 +20,7 @@
     </para>
     <para>
       <num>B.</num>
-      <text>Section —  Moving Violation.</text>
+      <text>Section — Moving Violation.</text>
       <para>
         <num>(1)</num>
         <text>13-919(g) — Operating dump truck vehicle in excess of speed limits</text>
@@ -347,50 +347,54 @@
       </para>
       <para>
         <num>(82)</num>
-        <text>21-1209(a)(1) — Failure to exercise due care for a bicycle, EPAMD, or motor scooter</text>
+        <text>21-1135(B)(1) — Failure to remove accumulated snow and ice.</text>
       </para>
       <para>
         <num>(83)</num>
-        <text>21-1209(a)(2) — Failure to provide minimum 3-foot distance when passing a bicycle/EPAMD/motor scooter</text>
+        <text>21-1209(a)(1) — Failure to exercise due care for a bicycle, EPAMD, or motor scooter</text>
       </para>
       <para>
         <num>(84)</num>
-        <text>21-1209(d) — Failure to yield right of way to a bicycle/EPAMD/motor scooter in designated bike lane or shoulder</text>
+        <text>21-1209(a)(2) — Failure to provide minimum 3-foot distance when passing a bicycle/EPAMD/motor scooter</text>
       </para>
       <para>
         <num>(85)</num>
-        <text>21-1302 — Improper riding/transporting person/articles on motorcycle</text>
+        <text>21-1209(d) — Failure to yield right of way to a bicycle/EPAMD/motor scooter in designated bike lane or shoulder</text>
       </para>
       <para>
         <num>(86)</num>
-        <text>21-1303 — Improper operation of motorcycle on laned highway</text>
+        <text>21-1302 — Improper riding/transporting person/articles on motorcycle</text>
       </para>
       <para>
         <num>(87)</num>
-        <text>21-1303.1(a) — Operating on unauthorized roadway/improper horsepower motorcycle</text>
+        <text>21-1303 — Improper operation of motorcycle on laned highway</text>
       </para>
       <para>
         <num>(88)</num>
-        <text>21-1304 — Riding motorcycle while attached to another vehicle</text>
+        <text>21-1303.1(a) — Operating on unauthorized roadway/improper horsepower motorcycle</text>
       </para>
       <para>
         <num>(89)</num>
-        <text>21-1404 — Failure to obey sign/signal/order direction at vehicle crossing</text>
+        <text>21-1304 — Riding motorcycle while attached to another vehicle</text>
       </para>
       <para>
         <num>(90)</num>
-        <text>21-1408 — Making a prohibited turn on vehicular crossing/crossover</text>
+        <text>21-1404 — Failure to obey sign/signal/order direction at vehicle crossing</text>
       </para>
       <para>
         <num>(91)</num>
-        <text>21-1409 — Failure to maintain posted minimum speed on a vehicular crossing</text>
+        <text>21-1408 — Making a prohibited turn on vehicular crossing/crossover</text>
       </para>
       <para>
         <num>(92)</num>
-        <text>21-1410 — Driving vehicle exceeding height/weight/width on vehicular crossing</text>
+        <text>21-1409 — Failure to maintain posted minimum speed on a vehicular crossing</text>
       </para>
       <para>
         <num>(93)</num>
+        <text>21-1410 — Driving vehicle exceeding height/weight/width on vehicular crossing</text>
+      </para>
+      <para>
+        <num>(94)</num>
         <text>21-1412 — Violating special provisions while driving through tunnel</text>
       </para>
     </para>
@@ -398,12 +402,14 @@
       <num>C.</num>
       <text>Other violations shall be assessed the point value as prescribed in the <cite doc="Md. Code" path="gtr">Transportation Article, Annotated Code of Maryland</cite>.</text>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-168-F" target-path="11|17|13|.02" type="History" display="false"/>
+    </annotations>
   </section>
   <annotations>
     <annotation managed="false" type="Authority" dest="container">Transportation Article, §§<cite doc="Md. Code" path="gtr|12-104">12-104</cite>(b) and <cite doc="Md. Code" path="gtr|16-402">16-402</cite>, Annotated Code of Maryland</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1989-02-06">Effective date: February 6, 1989 (16:2 Md. R. 161)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1998-04-20"><cite path="|11|17|13|.01">Regulation .01</cite> amended effective April 20, 1998 (25:8 Md. R. 596)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2023-08-21"><cite path="|11|17|13|.02|B.">Regulation .02B</cite> amended effective September 16, 1991 (18:18 Md. R. 2007); March 30, 1992 (19:6 Md. R. 675); April 20, 1998 (25:8 Md. R. 596); August 23, 1999 (26:17 Md. R. 1325); June 12, 2000 (27:11 Md. R. 1078); October 1, 2005 (32:18 Md. R. 1520); October 1, 2009 (36:19 Md. R. 1437); October 18, 2010 (37:21 Md. R. 1436); October 19, 2020 (47:21 Md. R. 904); August 21, 2023 (50:16 Md. R. 726)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|11|17|13|.02|B.">Regulation .02B</cite> amended effective September 16, 1991 (18:18 Md. R. 2007); March 30, 1992 (19:6 Md. R. 675); April 20, 1998 (25:8 Md. R. 596); August 23, 1999 (26:17 Md. R. 1325); June 12, 2000 (27:11 Md. R. 1078); October 1, 2005 (32:18 Md. R. 1520); October 1, 2009 (36:19 Md. R. 1437); October 18, 2010 (37:21 Md. R. 1436); October 19, 2020 (47:21 Md. R. 904); August 21, 2023 (50:16 Md. R. 726); December 21, 2026 (53:25 Md. R. 1261)</annotation>
   </annotations>
 </container>

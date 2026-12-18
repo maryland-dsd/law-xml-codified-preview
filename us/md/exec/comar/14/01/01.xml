@@ -612,7 +612,16 @@
       </para>
       <para>
         <num>(4)</num>
-        <text>Public Written Comments Requested by the Board. If the Board requests public comment by posting notice of the request and a due date on its website, a member of the public may submit written comments to the Board within the time period prescribed by the notice in accordance with the procedures in §B(1) and (5) this regulation.</text>
+        <text>Public Written Comments Requested by the Board. If the Board requests public comment by posting notice of the request and a due date on its website, a member of the public may submit written comments to the Board within the time period prescribed by the notice in accordance with the procedures in §B(1) and (5) this regulation</text>
+        <para>
+          <num>(a)</num>
+          <text>If the Board requests public comment by posting notice of the request and a due date on its website, a member of the public may submit written comments to the Board within the time period prescribed by the notice in accordance with the procedures in §B(1) and (5) of this regulation.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>The notice shall provide a period of at least 15 days for the submission of comments.</text>
+        </para>
+        <aftertext>.</aftertext>
       </para>
       <para>
         <num>(5)</num>
@@ -643,7 +652,9 @@
         </para>
       </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-132-F" target-path="14|01|01|.05" type="History" display="false"/>
+    </annotations>
   </section>
   <section cache:ref-path="14|01|01|.06">
     <prefix>Regulation</prefix>
@@ -996,6 +1007,7 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2023-12-25"><cite path="|14|01|01|.03">Regulation .03</cite> adopted effective December 25, 2023 (50:25 Md. R. 1089)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2023-12-25"><cite path="|14|01|01|.04">Regulation .04</cite> adopted effective December 25, 2023 (50:25 Md. R. 1089)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2023-12-25"><cite path="|14|01|01|.05">Regulation .05</cite> adopted effective December 25, 2023 (50:25 Md. R. 1089)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|14|01|01|.05|B.">Regulation .05B</cite> amended effective December 10, 2026 (53:24 Md. R. 1206)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-04-28"><cite path="|14|01|01|.06">Regulation .06</cite> adopted effective April 28, 2025 (52:8 Md. R. 359)</annotation>
   </annotations>
 </container>

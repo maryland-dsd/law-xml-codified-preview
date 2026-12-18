@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="https://open.law/schemas/library" xmlns:codified="https://open.law/schemas/codified" xmlns:codify="https://open.law/schemas/codify" xmlns:xi="http://www.w3.org/2001/XInclude" id="Editor Action 2026-12-04">
+  <meta>
+    <effective>2026-12-04</effective>
+    <history>
+      <adopted>2026-12-04</adopted>
+    </history>
+  </meta>
+  <codify:replace-or-insert history="none" doc="Code of Maryland Regulations" path="10|34|32|annos" codified:replace-or-insert-action="replace">
+    <annotations>
+      <annotation managed="false" type="Authority" dest="container">Health Occupations Article, §§<cite doc="Md. Code" path="gho|12-101">12-101</cite>, <cite doc="Md. Code" path="gho|12-102">12-102</cite>(b), <cite doc="Md. Code" path="gho|12-508">12-508</cite>, and <cite doc="Md. Code" path="gho|12-6">12-6</cite>A-10, Annotated Code of Maryland</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container">Effective date:</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2006-04-24">Regulations <cite path="|10|34|32|.01" doc="Code of Maryland Regulations">.01</cite>—<cite path="|10|34|32|.07" doc="Code of Maryland Regulations">.07</cite> adopted as an emergency provision effective December 16, 2005 (33:1 Md. R. 34); adopted permanently effective April 24, 2006 (33:8 Md. R. 734)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2007-07-02"><cite path="|10|34|32|.03|A." doc="Code of Maryland Regulations">Regulation .03A</cite> amended effective July 2, 2007 (34:13 Md. R. 1151)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2007-07-02"><cite path="|10|34|32|.08" doc="Code of Maryland Regulations">Regulation .08</cite> adopted effective July 2, 2007 (34:13 Md. R. 1151)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2009-08-01" discontinuity="true">Chapter revised effective August 1, 2009 (36:15 Md. R. 1167)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2012-01-23"><cite path="|10|34|32|.03" doc="Code of Maryland Regulations">Regulation .03</cite> amended as an emergency provision effective October 1, 2011 (38:24 Md. R. 1495); amended permanently effective January 23, 2012 (39:1 Md. R. 18)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2014-04-28" discontinuity="true">Chapter revised effective April 28, 2014 (41:8 Md. R. 472)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-11-28"><cite path="|10|34|32|.02|B." doc="Code of Maryland Regulations">Regulation .02B</cite> amended as an emergency provision effective November 20, 2025 (52:25 Md. R. 1266); emergency status extended to November 28, 2026 (53:13</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-11-28">Md. R. 582); emergency expired effective November 28, 2026</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-11-28"><cite path="|10|34|32|.03" doc="Code of Maryland Regulations">Regulation .03</cite> amended as an emergency provision effective November 20, 2025 (52:25 Md. R. 1266); emergency status extended to November 28, 2026 (53:13</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2018-12-31"><cite path="|10|34|32|.03|D." doc="Code of Maryland Regulations">Regulation .03D</cite> amended effective December 31, 2018 (45:26 Md. R. 1246)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-11-28">Regulations <cite path="|10|34|32|.04" doc="Code of Maryland Regulations">.04</cite>— <cite path="|10|34|32|.08" doc="Code of Maryland Regulations">.08</cite> amended as an emergency provision effective November 20, 2025 (52:25 Md. R. 1266); emergency status extended to November 28, 2026</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-11-28">(53:13 Md. R. 582); emergency expired effective November 28, 2026</annotation>
+    </annotations>
+  </codify:replace-or-insert>
+  <codify:replace-or-insert history="none" doc="Code of Maryland Regulations" path="13A|05|05|annos" codified:replace-or-insert-action="replace">
+    <annotations>
+      <annotation managed="false" type="Authority" dest="container">Education Article, §§<cite doc="Md. Code" path="ged|2-205">2-205</cite>(b) and (c), 7-401—7-404, 7-409, and 7-426, Annotated Code of Maryland</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1985-07-01">Effective date: July 1, 1985 (12:13 Md. R. 1281)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1987-02-23">Regulations .01 and .02 amended effective February 23, 1987 (14:4 Md. R. 419)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1987-02-23">Regulations <cite path="|13A|05|05|.03" doc="Code of Maryland Regulations">.03</cite>—<cite path="|13A|05|05|.05" doc="Code of Maryland Regulations">.05</cite> adopted effective February 23, 1987 (14:4 Md. R. 419)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1989-01-15" discontinuity="true">Chapter revised effective January 15, 1989 (15:27 Md. R. 3134)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2008-12-01"><cite path="|13A|05|05|.01" doc="Code of Maryland Regulations">Regulation .01</cite> amended effective December 1, 2008 (35:24 Md. R. 2079)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-11-23"><cite path="|13A|05|05|.01|A." doc="Code of Maryland Regulations">Regulation .01A</cite>, B amended effective November 23, 2026 (53:23 Md. R. 1168)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2008-12-01"><cite path="|13A|05|05|.02|A." doc="Code of Maryland Regulations">Regulation .02A</cite>, B amended effective December 1, 2008 (35:24 Md. R. 2079)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2019-07-29"><cite path="|13A|05|05|.02" doc="Code of Maryland Regulations">Regulation .02</cite> repealed and new Regulation .02 adopted effective July 29, 2019 (46:15 Md. R. 655)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2019-07-29"><cite path="|13A|05|05|.04" doc="Code of Maryland Regulations">Regulation .04</cite> repealed and new Regulation .04 adopted effective July 29, 2019 (46:15 Md. R. 655)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1991-05-13"><cite path="|13A|05|05|.05" doc="Code of Maryland Regulations">Regulation .05</cite> repealed and new Regulation .05 adopted effective May 13, 1991 (18:9 Md. R. 1010)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1991-05-13">Regulations <cite path="|13A|05|05|.06" doc="Code of Maryland Regulations">.06</cite>—<cite path="|13A|05|05|.15" doc="Code of Maryland Regulations">.15</cite> adopted effective May 13, 1991 (18:9 Md. R. 1010)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2010-06-28"><cite path="|13A|05|05|.06|B." doc="Code of Maryland Regulations">Regulation .06B</cite> amended effective June 28, 2010 (37:13 Md. R. 853)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2010-06-28"><cite path="|13A|05|05|.07|C." doc="Code of Maryland Regulations">Regulation .07C</cite> amended effective June 28, 2010 (37:13 Md. R. 853)</annotation>
+      <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-11-23"><cite path="|13A|05|05|.06" doc="Code of Maryland Regulations">Regulation .06</cite> adopted effective November 23, 2026 (53:23 Md. R. 1168)</annotation>
+    </annotations>
+  </codify:replace-or-insert>
+</document>

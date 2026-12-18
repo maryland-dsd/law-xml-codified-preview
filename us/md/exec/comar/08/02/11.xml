@@ -1042,6 +1042,7 @@
     <annotations>
       <annotation app="2026-02-16" doc="Maryland Register, Volume 53, Issue 3" eff="2026-02-16" path="regulations|final|25-241-F" target-path="08|02|11|.01" type="History" display="false"/>
       <annotation app="2026-02-16" doc="Editor Action 2026-03-09" eff="2026-03-09" path="" target-path="08|02|11|.01" type="History" display="false"/>
+      <annotation app="2027-01-01" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-136-F" target-path="08|02|11|.01" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -1176,6 +1177,7 @@
     </para>
     <annotations>
       <annotation app="2026-02-16" doc="Maryland Register, Volume 53, Issue 3" eff="2026-02-16" path="regulations|final|25-241-F" target-path="08|02|11|.03" type="History" display="false"/>
+      <annotation app="2027-01-01" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-136-F" target-path="08|02|11|.03" type="History" display="false"/>
     </annotations>
   </section>
   <section cache:ref-path="08|02|11|.04">

@@ -366,12 +366,53 @@
         <text>Second or subsequent violation—$5,000.</text>
       </para>
     </para>
-    <annotations/>
+    <para>
+      <num>EE.</num>
+      <text>Offering to act as a solar contractor without a solar contractor license issued by the Commission:</text>
+      <para>
+        <num>(1)</num>
+        <text>First violation—$1,000; and</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Second or subsequent violation—$3,000.</text>
+      </para>
+    </para>
+    <para>
+      <num>FF.</num>
+      <text>Acting as a solar contractor without a solar contractor license issued by the Commission:</text>
+      <para>
+        <num>(1)</num>
+        <text>First violation—$1,500; and</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Second or subsequent violation—$5,000.</text>
+      </para>
+    </para>
+    <para>
+      <num>GG.</num>
+      <text>Falsely certifying that a residential rooftop solar energy generating system is compliant with all federal, State, and local laws regarding workmanship or that the solar panels, inverters, racking systems, and all other components meet the minimum standards for product design.</text>
+      <para>
+        <num>(1)</num>
+        <text>First violation—$1,500; and</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Second or subsequent violation—$5,000.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|25-312-F" target-path="09|08|06|.02" type="History" display="false"/>
+    </annotations>
   </section>
   <annotations>
     <annotation managed="false" type="Authority" dest="container">Business Regulation Article, §§<cite doc="Md. Code" path="gbr|8-207">8-207</cite>(a) and <cite doc="Md. Code" path="gbr|8-620">8-620</cite>(c)(<cite doc="Md. Code" path="gbr|1">1</cite>), Annotated Code of Maryland</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2012-05-14">Effective date: May 14, 2012 (39:9 Md. R. 611)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-06-23"><cite path="|09|08|06|.02|I.">Regulation .02I</cite>, T, Z amended effective June 23, 2025 (52:12 Md. R. 599)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-06-23"><cite path="|09|08|06|.02|D.">Regulation .02D</cite>D adopted effective June 23, 2025 (52:12 Md. R. 599)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|09|08|06|.02|E.">Regulation .02E</cite>E adopted effective December 10, 2026 (53:24 Md. R. 1204)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|09|08|06|.02|F.">Regulation .02F</cite>F adopted effective December 10, 2026 (53:24 Md. R. 1204)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|09|08|06|.02|G.">Regulation .02G</cite>G adopted effective December 10, 2026 (53:24 Md. R. 1204)</annotation>
   </annotations>
 </container>

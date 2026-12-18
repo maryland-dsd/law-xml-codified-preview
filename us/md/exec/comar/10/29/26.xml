@@ -1,0 +1,408 @@
+<?xml version='1.0' encoding='utf-8'?>
+<container xmlns="https://open.law/schemas/library" xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:codified="https://open.law/schemas/codified" xmlns:codify="https://open.law/schemas/codify" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <prefix>Chapter</prefix>
+  <num>26</num>
+  <heading>Natural Organic Reduction — Complaints and Disciplinary Procedures</heading>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.01</num>
+    <heading>Scope.</heading>
+    <text>This chapter governs inspections, standards, the complaint process, investigations, grounds for discipline, and penalties for reduction facilities.</text>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-128-F" target-path="10|29|26" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.02</num>
+    <heading>Inspection by the Board.</heading>
+    <para>
+      <num>A.</num>
+      <text>A reduction facility shall be available for inspection by a representative of the Board at any time during operating hours.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>A reduction facility shall be inspected:</text>
+      <para>
+        <num>(1)</num>
+        <text>On at least a biennial basis;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>In furtherance of an investigation; and</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Upon the initial sale, permitting, or change of ownership of the reduction facility.</text>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>The permit holder or any person responsible for day-to-day operation of the vessels shall be available to accompany the inspector during the inspection and sign the initial inspection report.</text>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>A copy of the inspection report shall be provided to the permit holder or registered reduction facility operator responsible for the day-to-day operation of the reduction facility.</text>
+    </para>
+    <para>
+      <num>E.</num>
+      <text>Reduction Facility Minimum Standards. A reduction facility shall maintain the following minimum standards:</text>
+      <para>
+        <num>(1)</num>
+        <text>The premises shall be maintained in a sanitary manner to comply with the Centers for Disease Control and Prevention’s guidelines on universal precautions and the Maryland Occupational Safety and Health Act;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Except by express written consent of the authorizing agent to perform simultaneous, multiple reductions, prohibit more than one decedent in a single vessel at a time;</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Ensure a vessel shall be completely cleaned after each natural organic reduction to prevent unauthorized co-mingling;</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Prohibit the co-mingling of human remains and pet remains in the holding facility;</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>Ensure separate vessels are dedicated for the reduction of human remains and the reduction of pet remains;</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>Ensuring there is not:</text>
+        <para>
+          <num>(a)</num>
+          <text>Co-mingling of one decedent’s soil remains with another decedent’s soil remains or reduced pet remains without written consent by the authorizing agent; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Any form of misrepresentation in the return of the soil remains;</text>
+        </para>
+      </para>
+      <para>
+        <num>(7)</num>
+        <text>Excluding a decedent with a known communicable infection, confirm that human remains are properly identified before natural organic reduction by verifying that the documentation accompanying the human remains is consistent with a visual observation of the human remains;</text>
+      </para>
+      <para>
+        <num>(8)</num>
+        <text>Each burial transit permit shall be an original document pertaining to the decedent;</text>
+      </para>
+      <para>
+        <num>(9)</num>
+        <text>Each reduction facility shall have:</text>
+        <para>
+          <num>(a)</num>
+          <text>A sink with hot and cold water in the room in which the vessel is housed; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>The equipment necessary to thoroughly clean the floor within the room housing the vessel with water and an appropriate sanitizing agent;</text>
+        </para>
+      </para>
+      <para>
+        <num>(10)</num>
+        <text>Ensuring the name of the decedent shall be visible on the outside of the vessel;</text>
+      </para>
+      <para>
+        <num>(11)</num>
+        <text>Ensuring that human remains are properly stored prior to natural organic reduction;</text>
+      </para>
+      <para>
+        <num>(12)</num>
+        <text>Ensuring that reduction facilities:</text>
+        <para>
+          <num>(a)</num>
+          <text>Use only mechanical pulverizing equipment meeting industry standards that are cleaned between each use; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Pulverize the soil remains with a mortar and pestle if the:</text>
+          <para>
+            <num>(i)</num>
+            <text>Soil remains are not sufficient in amount for pulverizing in mechanical equipment; or</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>Required pulverization has not been achieved using mechanical equipment;</text>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>(13)</num>
+        <text>Maintain separate pulverizing drums dedicated for soil remains and reduced pet remains;</text>
+      </para>
+      <para>
+        <num>(14)</num>
+        <text>Ensuring that a reduction facility may not refuse to release soil remains pending payment of any outstanding fees;</text>
+      </para>
+      <para>
+        <num>(15)</num>
+        <text>Prohibiting the use of portable fans in the area of the vessel, where curing occurs, or pulverizing equipment;</text>
+      </para>
+      <para>
+        <num>(16)</num>
+        <text>Ensuring that before pulverizing, the mechanical pulverizer is clamped, if a clamp is present;</text>
+      </para>
+      <para>
+        <num>(17)</num>
+        <text>Ensuring that the permit holder or registered reduction facility operator is:</text>
+        <para>
+          <num>(a)</num>
+          <text>Present at the reduction facility during regular business hours; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Uses remote electronic monitoring of the status of each vessel’s progress during natural organic reduction after regular business hours; and</text>
+        </para>
+      </para>
+      <para>
+        <num>(18)</num>
+        <text>Ensuring that all individuals who operate the vessels in a reduction facility are certified by the Cremation Association of North America (CANA), International Cemetery, Cremation and Funeral Association (ICCFA), or other equivalent certification recognized by the Board. Provided that individuals receiving training toward certification to operate a vessel shall be allowed to work under the supervision of a registered reduction facility operator who has the required certification for a period not to exceed 6 months.</text>
+      </para>
+    </para>
+    <para>
+      <num>F.</num>
+      <text>The following completed forms shall be available at all times for inspection and copying by the Board or an inspector and are subject to be pulled at random by an inspector:</text>
+      <para>
+        <num>(1)</num>
+        <text>Natural organic reduction authorization form;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Burial transit permit;</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Delegation of authority form;</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Record of natural organic reduction, including evidence of all human remains reaching a minimum temperature of 131°F for 72 consecutive hours during the natural organic reduction process;</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>Certificate of natural organic reduction;</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>Return of the soil remains certificate; and</text>
+      </para>
+      <para>
+        <num>(7)</num>
+        <text>The Reduction Facility Operations Plan (RFOP) as described under <cite path="10.29.24.07|B.">COMAR 10.29.24.07B</cite>.</text>
+      </para>
+    </para>
+    <para>
+      <num>G.</num>
+      <text>Inspection results shall be written on forms approved by the Board.</text>
+    </para>
+    <para>
+      <num>H.</num>
+      <text>The Board representative performing the inspection shall, on completion of the inspection:</text>
+      <para>
+        <num>(1)</num>
+        <text>Apprise the permit holder of the findings of the inspection; and</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Provide the permit holder or representative of the permit holder with a copy of the inspection report.</text>
+      </para>
+    </para>
+    <para>
+      <num>I.</num>
+      <text>The permit holder or representative of the permit holder shall sign and verify receipt of the inspection report.</text>
+    </para>
+    <para>
+      <num>J.</num>
+      <text>At the time of the Board inspection, the permit holder shall provide written documentation to the Board’s inspector that:</text>
+      <para>
+        <num>(1)</num>
+        <text>The vessel or vessels have been inspected in accordance with manufacturer specifications;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>In accordance with manufacturer specifications, it is not time for a manufacturer’s inspection; or</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>The permit holder has requested that the manufacturer conduct an inspection of the vessel.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-128-F" target-path="10|29|26" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.03</num>
+    <heading>Reduction Facility Inspection Report, Deficiencies, and Penalties.</heading>
+    <para>
+      <num>A.</num>
+      <text>The Board shall review the inspection report and make a determination as to whether a deficiency exists.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>The Board shall notify the permit holder of the results of the inspection by providing a copy of the inspection report to the permit holder.</text>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>If a permit holder passes an inspection, the permit holder shall prominently display on the premises in public view a statement issued by the Board that the reduction facility has successfully passed an inspection.</text>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>If the Board finds a deficiency, the Board shall:</text>
+      <para>
+        <num>(1)</num>
+        <text>Within 7 days, notify the permit holder of the deficiency or failure to pass the inspection; and</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Provide a copy of the inspection report and notice of deficiency or failure to pass the inspection to the reduction facility permit holder within 30 days of completion of the inspection.</text>
+      </para>
+    </para>
+    <para>
+      <num>E.</num>
+      <text>Correction of Deficiency.</text>
+      <para>
+        <num>(1)</num>
+        <text>Except as provided in this section, a permit holder shall correct a deficiency within 30 days after receipt of notification or sooner as determined by the Board.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The Board may require immediate correction of a deficiency if the Board considers the correction necessary in the interest of public health.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>The permit holder may request an extension of time for correction of a deficiency, which shall be approved by the Board.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Upon completion of correction of all deficiencies, the permit holder shall notify the Board.</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>Upon notification by the permit holder of completion of correction of a deficiency or deficiencies, a representative of the Board shall re-inspect the reduction facility.</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>The Board shall notify the permit holder in writing of the results of the re-inspection by providing a copy of a new inspection report to the permit holder.</text>
+      </para>
+      <para>
+        <num>(7)</num>
+        <text>If re-inspection reveals additional deficiencies not cited in the first report, the permit holder shall correct those deficiencies in the time period specified by the Board unless an extension of time is requested by the permit holder and approved by the Board.</text>
+      </para>
+    </para>
+    <para>
+      <num>F.</num>
+      <text>Penalties. In the event that a permit holder fails to allow an inspection of the reduction facility or fails to comply with a notice to correct deficiencies or violations within the time specified:</text>
+      <para>
+        <num>(1)</num>
+        <text>The Board shall:</text>
+        <para>
+          <num>(a)</num>
+          <text>Deem the failure to be a threat to public health, safety, or welfare and require emergency action;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Summarily suspend the reduction facility permit as provided under <cite doc="Md. Code" path="gsg|10-226">State Government Article, §10-226(c)(2), Annotated Code of Maryland</cite>;</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Provide notice of the Board’s action to the permit holder; and</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>Provide the permit holder an opportunity to be heard pursuant to <cite doc="Md. Code" path="gbr|5-312">Business Regulation Article, §5-312, Annotated Code of Maryland</cite>; and</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The permit holder shall prominently display on the premises in public view a statement issued by the Board that the reduction facility has failed to pass an inspection until such time as an inspection is passed.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-128-F" target-path="10|29|26" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.04</num>
+    <heading>Complaints.</heading>
+    <para>
+      <num>A.</num>
+      <text>If the permit holder was issued a permit by the Board, a complaint shall be:</text>
+      <para>
+        <num>(1)</num>
+        <text>Filed in compliance with the provisions of <cite path="10.29.11.03">COMAR 10.29.11.03</cite>; and</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Processed in accordance with the provisions of <cite path="10.29.11.04">COMAR 10.29.11.04</cite>.</text>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>The Board may initiate a complaint or investigation on its own.</text>
+    </para>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-128-F" target-path="10|29|26" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.05</num>
+    <heading>Grounds for Discipline, Hearing, and Penalties.</heading>
+    <para>
+      <num>A.</num>
+      <text>Pursuant to the provisions of Health Occupations Article, §§<cite doc="Md. Code" path="gho|7-316">7-316</cite> and <cite doc="Md. Code" path="gho|7-319">7-319</cite>, Annotated Code of Maryland, the Board may:</text>
+      <para>
+        <num>(1)</num>
+        <text>Deny an applicant:</text>
+        <para>
+          <num>(a)</num>
+          <text>A reduction facility permit; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>A reduction facility operator registration;</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Reprimand any:</text>
+        <para>
+          <num>(a)</num>
+          <text>Permit holder; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Registered reduction facility operator; or</text>
+        </para>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Suspend or revoke:</text>
+        <para>
+          <num>(a)</num>
+          <text>A reduction facility permit; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>A reduction facility operator registration.</text>
+        </para>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Pursuant to the provisions of <cite doc="Md. Code" path="gho|7-317">Health Occupations Article, §7-317, Annotated Code of Maryland</cite>, if the Board, after bringing an action, finds that there are grounds for probation, suspension, or revocation, the Board may impose a penalty not exceeding $10,000.</text>
+    </para>
+    <annotations>
+      <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-128-F" target-path="10|29|26" type="History" display="false"/>
+    </annotations>
+  </section>
+  <annotations>
+    <annotation managed="false" type="Authority" dest="container">Health Occupations Article, §§<cite doc="Md. Code" path="gho|7-205">7-205</cite>, <cite doc="Md. Code" path="gho|7-316">7-316</cite>, <cite doc="Md. Code" path="gho|7-317">7-317</cite>, and <cite doc="Md. Code" path="gho|7-319">7-319</cite>, Annotated Code of Maryland</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21">Effective date: December 21, 2026 (53:21 Md. R 1260)</annotation>
+  </annotations>
+  <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-128-F" target-path="10|29|26" type="History" display="false"/>
+</container>

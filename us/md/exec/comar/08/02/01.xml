@@ -1261,18 +1261,26 @@
       <text>Black Bass Tournament Permit.</text>
       <para>
         <num>(1)</num>
-        <text>A person shall obtain a black bass tournament permit prior to conducting a fishing tournament that:</text>
+        <text>A person shall obtain a black bass tournament permit prior to conducting a fishing tournament:</text>
         <para>
           <num>(a)</num>
-          <text>Has ten or more boats participating;</text>
+          <text>That has ten or more boats participating;</text>
         </para>
         <para>
           <num>(b)</num>
-          <text>Has a specific location where fish are weighed, measured, counted, or otherwise entered into the tournament; and</text>
+          <text>Where fish are weighed, measured, counted or otherwise entered into the tournament:</text>
+          <para>
+            <num>(i)</num>
+            <text>At a specific physical location; or</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>Through a catch-weigh-release or catch-photo-release format, provided that tournament fishing is restricted to the waters of Maryland and no more than two additional jurisdictions; and</text>
+          </para>
         </para>
         <para>
           <num>(c)</num>
-          <text>Provides anglers an offer, reward, or incentive for catching black bass.</text>
+          <text>That provides anglers an offer, reward, or incentive specifically for catching black bass.</text>
         </para>
       </para>
       <para>
@@ -1316,7 +1324,9 @@
       <num>G.</num>
       <text>The Department may deny an application for a black bass tournament permit for failing to comply with the conditions of the applicant’s most recent black bass tournament permit.</text>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-126-F" target-path="08|02|01|.11" type="History" display="false"/>
+    </annotations>
   </section>
   <section cache:ref-path="08|02|01|.12">
     <prefix>Regulation</prefix>
@@ -2208,6 +2218,7 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2012-05-28"><cite path="|08|02|01|.10">Regulation .10</cite> adopted effective May 28, 2012 (39:10 Md. R. 659)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2022-08-08"><cite path="|08|02|01|.10|A.">Regulation .10A</cite> amended effective August 8, 2022 (49:16 Md. R. 757)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container"><cite path="|08|02|01|.11">Regulation .11</cite> adopted effective October 29. 2012 (39:21 Md. R. 1377)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|08|02|01|.11|C.">Regulation .11C</cite> amended effective December 10, 2026 (53:24 Md. R. 1204)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2013-11-25"><cite path="|08|02|01|.12">Regulation .12</cite> adopted effective November 25, 2013 (40:23 Md. R. 1932)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-01-06"><cite path="|08|02|01|.12|B.">Regulation .12B</cite> amended effective June 15, 2020 (47:12 Md. R. 595); February 8, 2021 (48:3 Md. R. 93); December 11, 2023 (50:24 Md. R. 1040); January 6, 2025 (51:26 Md. R. 1186)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2015-03-30"><cite path="|08|02|01|.13">Regulation .13</cite> adopted effective March 30, 2015 (42:6 Md. R. 510)</annotation>

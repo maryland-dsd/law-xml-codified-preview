@@ -6,8 +6,10 @@
   <section>
     <prefix>Regulation</prefix>
     <num>.01</num>
-    <heading>Methods of Fishing in Tidal Waters - Repealed</heading>
-    <annotations/>
+    <heading>Methods of Fishing in Tidal Waters — Repealed</heading>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-060-F" target-path="08|02|05|.01" type="History" display="false"/>
+    </annotations>
   </section>
   <section cache:ref-path="08|02|05|.02">
     <prefix>Regulation</prefix>
@@ -515,18 +517,32 @@
       <text>General.</text>
       <para>
         <num>(1)</num>
-        <text>When the menhaden quota, established by the Atlantic States Marine Fisheries Commission, has been met, the Secretary may issue a public notice on the Fisheries Service website to modify the season and catch limits in compliance with the Atlantic States Marine Fisheries Commission Interstate Fishery Management Plan.</text>
+        <text>Public Notice.</text>
+        <para>
+          <num>(a)</num>
+          <text>When the menhaden quota, established by the Atlantic States Marine Fisheries Commission, has been met, the Secretary may issue a public notice on the Department’s website to modify the season and catch limits in compliance with the Atlantic States Marine Fisheries Commission Interstate Fishery Management Plan.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>The public notice shall state its effective hour and date and shall be published on the Department’s website at least 48 hours in advance of the effective hour and date.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>The Secretary shall make a reasonable effort to disseminate a public notice issued under this section through various other media so that an affected individual has a reasonable opportunity to be informed.</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>A violation of the restrictions set by the Secretary in accordance with section is a violation of this regulation.</text>
+        </para>
       </para>
       <para>
         <num>(2)</num>
-        <text>The Secretary shall make a reasonable effort to disseminate a public notice issued under this section through various other media so that an affected individual has a reasonable opportunity to be informed.</text>
-      </para>
-      <para>
-        <num>(3)</num>
-        <text>A violation of the restrictions set by the Secretary in accordance with section is a violation of this regulation.</text>
+        <text>A seafood dealer licensed in accordance with <cite doc="Md. Code" path="gnr|4-701">Natural Resources Article, §4-701, Annotated Code of Maryland</cite>, shall allow Department staff to collect commercial fishery biological data required by the Atlantic States Marine Fisheries Commission Interstate Fishery Management Plan from Atlantic menhaden landed in Maryland.</text>
       </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-060-F" target-path="08|02|05|.07" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -1101,17 +1117,31 @@
     </para>
     <para>
       <num>F.</num>
-      <text>Public Notice. The Secretary:</text>
+      <text>Public Notice.</text>
       <para>
         <num>(1)</num>
-        <text>May modify, open, or close a season by publishing notice in a daily newspaper of general circulation at least 48 hours in advance, stating the effective hour and date; and</text>
+        <text>The Secretary may modify, open, or close a season in order to implement the Atlantic States Marine Fisheries Commission Fishery Management Plan for Weakfish by issuing a public notice on the Department’s website.</text>
       </para>
       <para>
         <num>(2)</num>
-        <text>Shall make a reasonable effort to disseminate public notice through various other media so that an affected person has reasonable opportunity to be informed.</text>
+        <text>The public notice shall state its effective hour and date and shall be published on the Department’s website at least 48 hours in advance of the effective hour and date.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>The Secretary shall make a reasonable effort to disseminate a public notice through various other media so that an affected person has a reasonable opportunity to be informed.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>A violation of the restrictions set by the Secretary in accordance with this section is a violation of this regulation.</text>
       </para>
     </para>
-    <annotations/>
+    <para>
+      <num>G.</num>
+      <text>Dealers. A seafood dealer licensed in accordance with <cite doc="Md. Code" path="gnr|4-701">Natural Resources Article, §4-701, Annotated Code of Maryland</cite> shall allow Department staff to collect commercial fishery biological data required by the Atlantic States Marine Fisheries Commission Interstate Fishery Management Plan from weakfish landed in Maryland.</text>
+    </para>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-060-F" target-path="08|02|05|.13" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -1544,26 +1574,36 @@
       <text>General.</text>
       <para>
         <num>(1)</num>
-        <text>The Secretary may modify catch limits or size limits or open or close a season in order to implement the Atlantic States Marine Fisheries Commission Fishery Management Plan for Tautog by issuing a public notice on the Department’s website.</text>
+        <text>Public Notice.</text>
+        <para>
+          <num>(a)</num>
+          <text>The Secretary may modify catch limits or size limits or open or close a season in order to implement the Atlantic States Marine Fisheries Commission Fishery Management Plan for Tautog by issuing a public notice on the Department’s website.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>The public notice shall state its effective hour and date and shall be published on the Department’s website at least 48 hours in advance of the effective hour and date.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>The Secretary shall make a reasonable effort to disseminate a public notice through various other media so that an affected person has a reasonable opportunity to be informed.</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>A violation of the restrictions set by the Secretary in accordance with this section is a violation of this regulation.</text>
+        </para>
       </para>
       <para>
         <num>(2)</num>
-        <text>The public notice shall state its effective hour and date and shall be published on the Department’s website at least 48 hours in advance of the effective hour and date.</text>
+        <text>An individual may not sell or purchase a commercially caught tautog, alive or dead, that has not been tagged in accordance with this regulation.</text>
       </para>
       <para>
         <num>(3)</num>
-        <text>The Secretary shall make reasonable effort to disseminate public notice through various other media so that an affected person has reasonable opportunity to be informed.</text>
-      </para>
-      <para>
-        <num>(4)</num>
-        <text>A violation of the restrictions set by the Secretary in accordance with this section is a violation of this regulation.</text>
-      </para>
-      <para>
-        <num>(5)</num>
-        <text>An individual may not sell or purchase a commercially caught tautog, alive or dead, that has not been tagged in accordance with this regulation.</text>
+        <text>A seafood dealer licensed in accordance with <cite doc="Md. Code" path="gnr|4-701">Natural Resources Article, §4-701, Annotated Code of Maryland</cite>, shall allow Department staff to collect commercial fishery biological data required by the Atlantic States Marine Fisheries Commission Interstate Fishery Management Plan from tautog landed in Maryland.</text>
       </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-060-F" target-path="08|02|05|.20" type="History" display="false"/>
+    </annotations>
   </section>
   <section cache:ref-path="08|02|05|.21">
     <prefix>Regulation</prefix>
@@ -3125,6 +3165,7 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2024-04-01"><cite path="|08|02|05|.07">Regulation .07</cite> amended effective September 2, 2013 (40:17 Md. R. 1419); March 3, 2014 (41:4 Md. R. 299); April 1, 2024 (51:6 Md. R. 270)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2018-01-01"><cite path="|08|02|05|.07|D.">Regulation .07D</cite> amended effective January 1, 2018 (44:26 Md. R. 1214)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2014-06-23"><cite path="|08|02|05|.07|D.">Regulation .07D</cite>, E amended effective June 23, 2014 (41:12 Md. R. 667)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|08|02|05|.07|G.">Regulation .07G</cite> amended effective December 10, 2026 (53:24 Md. R. 1204)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2016-03-28"><cite path="|08|02|05|.08">Regulation .08</cite> amended effective March 3, 2014 (41:4 Md. R. 299); March 28, 2016 (43:6 Md. R. 404)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2019-10-07"><cite path="|08|02|05|.08|A.">Regulation .08A</cite>, H amended effective October 7, 2019 (46:20 Md. R. 843)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2005-11-24"><cite path="|08|02|05|.08|D.">Regulation .08D</cite>, E amended effective November 24, 2005 (32:23 Md. R. 1825)</annotation>
@@ -3143,6 +3184,8 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2010-06-28"><cite path="|08|02|05|.13">Regulation .13</cite> amended as an emergency provision effective April 9, 2010 (37:10 Md. R. 718); amended permanently effective June 28, 2010 (37:13 Md. R. 851)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2014-04-14"><cite path="|08|02|05|.13">Regulation .13</cite> amended effective April 14, 2014 (41:7 Md. R. 421)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2007-10-08"><cite path="|08|02|05|.13|B.">Regulation .13B</cite> amended effective October 8, 2007 (34:20 Md. R. 1736)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|08|02|05|.13|F.">Regulation .13F</cite> amended effective December 10, 2026 (53:24 Md. R. 1204)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|08|02|05|.13|G.">Regulation .13G</cite> adopted effective December 10, 2026 (53:24 Md. R. 1204)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2012-07-23"><cite path="|08|02|05|.14">Regulation .14</cite> repealed and new Regulation .14 adopted effective July 23, 2012 (39:14 Md. R. 835)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2019-02-25"><cite path="|08|02|05|.15">Regulation .15</cite> amended effective February 25, 2019 (46:4 Md. R. 190)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2019-12-30"><cite path="|08|02|05|.15|B.">Regulation .15B</cite> amended effective December 30, 2019 (46:26 Md. R. 1163)</annotation>
@@ -3157,6 +3200,7 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2020-07-16"><cite path="|08|02|05|.20">Regulation .20</cite> amended effective July 16, 2020 (47:14 Md. R. 674)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2012-09-03"><cite path="|08|02|05|.20|A.">Regulation .20A</cite>, C amended effective April 2, 2012 (39:6 Md. R. 407); September 3, 2012 (39:16 Md. R. 1147)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2012-09-03"><cite path="|08|02|05|.20|D.">Regulation .20D</cite> adopted effective September 3, 2012 (39:17 Md. R. 1147)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10"><cite path="|08|02|05|.20|D.">Regulation .20D</cite> amended effective December 10, 2026 (53:24 Md. R. 1204)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2006-03-27"><cite path="|08|02|05|.21">Regulation .21</cite> amended effective March 27, 2006 (33:6 Md. R. 577)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2009-03-09"><cite path="|08|02|05|.21|A.">Regulation .21A</cite> amended effective February 11, 2008 (35:3 Md. R. 288); March 9, 2009 (36:5 Md. R. 422)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2009-06-29"><cite path="|08|02|05|.21|A.">Regulation .21A</cite> amended as an emergency provision effective April 11, 2009 (36:10 Md. R. 713); amended permanently effective June 29, 2009 (36:13 Md. R. 898)</annotation>

@@ -1,0 +1,236 @@
+<?xml version='1.0' encoding='utf-8'?>
+<container xmlns="https://open.law/schemas/library" xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:codified="https://open.law/schemas/codified" xmlns:codify="https://open.law/schemas/codify" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <prefix>Chapter</prefix>
+  <num>02</num>
+  <heading>Adapted Vehicle Access Pilot Program</heading>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.01</num>
+    <heading>Purpose.</heading>
+    <text>The purpose of the Adapted Vehicle Access Pilot Program is to provide adapted vehicles to eligible individuals who do not qualify for other programs offered by the Maryland Department of Disabilities that provide access to adapted vehicles.</text>
+    <annotations>
+      <annotation app="2026-11-23" doc="Maryland Register, Volume 53, Issue 23" eff="2026-11-23" path="regulations|final|26-086-F" target-path="" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-152-F" target-path="37|03|02" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.02</num>
+    <heading>Definitions.</heading>
+    <para>
+      <num>A.</num>
+      <text>In this chapter, the following terms have the meanings indicated.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Terms Defined.</text>
+      <para>
+        <num>(1)</num>
+        <text>“Adapted vehicle” means a motor vehicle that has been modified to be operated by an individual who requires a mobility aid. These modifications include, but are not limited to, changes to how the vehicle’s operator enters, exits, or drives the vehicle.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>“Department” means the Maryland Department of Disabilities.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>“Donations” means the voluntary transfer of property, services, or funds to the Program or an eligible individual for the purpose of:</text>
+        <para>
+          <num>(a)</num>
+          <text>Providing an adapted vehicle to an eligible individual at no cost or less than fair market value; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Partially or fully subsidizing the eligible individual’s cost of purchasing, repairing, or modifying an adapted or unadapted vehicle.</text>
+        </para>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>“Eligible individual” means an individual who has met the criteria in <cite path="|37|03|02|.04">Regulation .04 of this chapter</cite>.</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>“Program” means the Adapted Vehicle Access Pilot Program.</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>“Program partners” means private or public organizations that have entered into agreements with the Program to accept donations on behalf of the Program and make the donations available to eligible individuals.</text>
+      </para>
+      <para>
+        <num>(7)</num>
+        <text>“Services” means activities intended to:</text>
+        <para>
+          <num>(a)</num>
+          <text>Adapt or modify an otherwise unadapted vehicle;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Repair an adapted vehicle; or</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Otherwise ensure an adapted vehicle is operable in accordance with applicable federal, State of Maryland, and local safety standards and vehicle laws.</text>
+        </para>
+      </para>
+      <para>
+        <num>(8)</num>
+        <text>“Vehicle” means a motor vehicle that is either an adapted vehicle or an unadapted vehicle that can be modified to be operated by an individual who requires a mobility aid.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-11-23" doc="Maryland Register, Volume 53, Issue 23" eff="2026-11-23" path="regulations|final|26-086-F" target-path="" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-152-F" target-path="37|03|02" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.03</num>
+    <heading>Eligibility.</heading>
+    <para>
+      <num>A.</num>
+      <text>General Eligibility. To be eligible to receive a donation from the Program, an individual must:</text>
+      <para>
+        <num>(1)</num>
+        <text>Be a Maryland resident;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Have a disability for which the individual uses a mobility aid to assist with physical mobility such as, but not limited to, a wheelchair, cane, walker, orthotic device, prosthetic device, or other assistive device;</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Have a valid driver’s license or learner’s permit;</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Be ineligible for other programs offered by the Department that provide access to adapted vehicles. and</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>Meet the criteria for qualified drivers of adapted vehicles in .03B of this regulation.</text>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Criteria for Qualified Drivers of Adapted Vehicles.</text>
+      <para>
+        <num>(1)</num>
+        <text>Categorical Qualifications. The Program shall consider an individual to be a qualified driver of an adapted vehicle if the individual:</text>
+        <para>
+          <num>(a)</num>
+          <text>Has a current driver’s license with an appropriate restriction code for driving an adapted vehicle; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Has received a driving and adaptation assessment report conducted by an Occupational Therapist or Driver Rehabilitation Specialist within the 12 months prior to application for the Program.</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Other Qualifications. The Program may consider other criteria for qualification as determined by the Program on a case-by-case basis.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-11-23" doc="Maryland Register, Volume 53, Issue 23" eff="2026-11-23" path="regulations|final|26-086-F" target-path="" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-152-F" target-path="37|03|02" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.04</num>
+    <heading>Program Activities.</heading>
+    <para>
+      <num>A.</num>
+      <text>Permitted Activities. The Program’s activities include:</text>
+      <para>
+        <num>(1)</num>
+        <text>Selecting eligible individuals to participate in the Program;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Establishing criteria for prioritizing eligible individuals, including on the basis of the eligible individuals’ access to public transportation and ability to operate the particular adapted vehicles available to the Program;</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Facilitating donations in which an individual or a private or public organization provides a donation of a vehicle or service directly to an eligible individual;</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Soliciting donations by individuals or organizations to Program partners;</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>Facilitating access of eligible individuals to donated vehicles available from Program partners;</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>Seeking private and public funds and grants to support the Program;</text>
+      </para>
+      <para>
+        <num>(7)</num>
+        <text>Soliciting vendors to provide vehicle modifications and adaptation services or assist with Program activities as needed;</text>
+      </para>
+      <para>
+        <num>(8)</num>
+        <text>Developing and collecting quantitative and qualitative data for Program performance measures;</text>
+      </para>
+      <para>
+        <num>(9)</num>
+        <text>Developing recommendations for modifications to the Program should it extend beyond its statutory pilot period; and</text>
+      </para>
+      <para>
+        <num>(10)</num>
+        <text>Other activities as necessary to carry out the purpose of the Program.</text>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Prohibited Activities. The Program may not:</text>
+      <para>
+        <num>(1)</num>
+        <text>Take physical possession of a vehicle;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Take title of a vehicle;</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Store donated vehicles, or allow donated vehicles to be stored on State of Maryland property;</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Direct Program staff to perform maintenance, repairs, or inspections, or any other services on donated vehicles;</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>Direct Program staff to operate or transport donated vehicles;</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>Provide funds for ongoing costs of vehicle ownership, such as taxes, insurance, vehicle registration, or gasoline;</text>
+      </para>
+      <para>
+        <num>(7)</num>
+        <text>Assume or accept liability for any repair or adaptation, or for the consequences flowing from any repair or adaptation; or</text>
+      </para>
+      <para>
+        <num>(8)</num>
+        <text>Assume or accept liability for any ticket, violation, insurance, registration, or accident involving a driver of a vehicle adapted or obtained through the Program.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2026-11-23" doc="Maryland Register, Volume 53, Issue 23" eff="2026-11-23" path="regulations|final|26-086-F" target-path="" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-135-F" target-path="37|03" type="History" display="false"/>
+      <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-152-F" target-path="37|03|02" type="History" display="false"/>
+    </annotations>
+  </section>
+  <annotations>
+    <annotation managed="false" type="Authority" dest="container"><cite doc="Md. Code" path="ghu|7-110">Human Services Article, §7-110, </cite>Annotated Code of Maryland</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-10">Effective date: December 10, 2026 (53:24 Md. R. 1208)</annotation>
+  </annotations>
+  <annotation app="2026-12-10" doc="Maryland Register, Volume 53, Issue 24" eff="2026-12-10" path="regulations|final|26-152-F" target-path="37|03|02" type="History" display="false"/>
+</container>
